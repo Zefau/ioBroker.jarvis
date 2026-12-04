@@ -7,21 +7,22 @@ console.log(version, input, f);
 
 // no input given
 if (!input) {
-	process.exit();
+	process.exitCode = 0;
 }
 
 // exec callback
 const execFn = (error, stdout, stderr) => {
 	if (error) {
 		console.error(`exec error: ${error}`);
-		process.exit();
+		process.exitCode = 1;
+		return;
 	}
 	
 	console.log(`stdout: ${stdout}`);
 	console.error(`stderr: ${stderr}`);
 }
 
-try {
+if (input) try {
 	// parse fields
 	/*
 	const fields = JSON.parse(f);

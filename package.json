@@ -13,33 +13,31 @@
 		}
 	],
 	"dependencies": {
-		"@electron/asar": "^4.0.1",
-		"@iobroker/adapter-core": "^3.3.2",
-		"axios": "^1.13.2",
-		"date-fns": "^4.1.0",
-		"ip": "^2.0.1",
-		"node-ical": "^0.22.1",
-		"node-schedule": "^2.1.1",
+		"@iobroker/adapter-core": "^3.4.3",
+		"axios": "^1.22.0",
+		"date-fns": "^4.4.0",
+		"fs-extra": "^11.4.1",
+		"node-ical": "^0.27.7",
+		"node-schedule": "^2.1.2",
 		"platform": "^1.3.6",
 		"rfdc": "^1.4.1",
-		"rrule": "^2.8.1",
-		"semver": "^7.7.3",
-		"uuid": "^13.0.0",
-		"ws": "^8.18.3"
+		"semver": "^7.8.6",
+		"uuid": "^14.0.3",
+		"ws": "^8.23.1"
 	},
-	"deprecated": false,
 	"description": "jarvis - just another remarkable vis",
 	"devDependencies": {
 		"@iobroker/adapter-dev": "^1.5.0",
-		"@iobroker/testing": "^5.2.2",
-		"chai": "^6.2.1",
-		"mocha": "^11.7.5"
+		"@iobroker/dev-server": "^0.8.0",
+		"@iobroker/testing": "^6.3.4",
+		"chai": "^6.3.0",
+		"mocha": "^12.0.3"
 	},
 	"directories": {
 		"lib": "lib"
 	},
 	"engines": {
-		"node": ">= 20",
+		"node": ">= 24",
 		"npm": ">= 9.3.1",
 		"yarn": ">= 1.21.1"
 	},
@@ -47,6 +45,7 @@
 		"LICENSE",
 		"README.md",
 		"io-package.json",
+		"jarvis.js",
 		"jarvis.min.js",
 		"www",
 		"lib",
@@ -76,16 +75,17 @@
 	"license": "CC-BY-NC-ND-4.0",
 	"main": "jarvis.min.js",
 	"name": "iobroker.jarvis",
+	"version": "4.0.0-alpha.13",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/Zefau/ioBroker.jarvis.git"
 	},
 	"scripts": {
+		"dev-server": "node dev-tools/run-dev-server.js",
 		"test": "npm run test:package && npm run test:unit",
 		"test:integration": "mocha test/integration --exit",
 		"test:package": "mocha test/package --exit",
-		"test:unit": "mocha test/unit --exit",
+		"test:unit": "mocha test/unit test/network.js --exit",
 		"translate": "translate-adapter"
-	},
-	"version": "4.0.0-alpha.13"
+	}
 }
