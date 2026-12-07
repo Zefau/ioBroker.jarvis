@@ -1,7 +1,7 @@
 {
 	"common": {
 		"name": "jarvis",
-		"version": "4.0.0-alpha.16",
+		"version": "4.0.0-alpha.17",
 		"titleLang": {
 			"en": "jarvis - just another remarkable vis",
 			"uk": "jarvis - just another remarkable vis",
@@ -333,8 +333,8 @@
 		}
 	],
 	"custom": {
-		"version": "4.0.0-alpha.16",
-		"ts": "1796420129",
-		"date": "2026-12-04"
+		"version": "4.0.0-alpha.17",
+		"ts": "1796677821",
+		"date": "2026-12-07"
 	}
 }

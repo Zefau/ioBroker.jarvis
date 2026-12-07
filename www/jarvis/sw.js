@@ -8,7 +8,7 @@
  * - Everything which is used to verify the installation (`app.hash.json`, `app.licences.json`) and everything from other origins is never cached.
  * - WebSockets (the connection to the adapter) are not handled by service workers.
  */
-const VERSION = 'v4';
+const VERSION = 'v5';
 const SHELL_CACHE = 'jarvis-shell-' + VERSION;
 const ASSET_CACHE = 'jarvis-assets-' + VERSION;
 const MAX_ASSETS = 400;
