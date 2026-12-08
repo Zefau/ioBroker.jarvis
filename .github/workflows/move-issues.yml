@@ -40,7 +40,7 @@ jobs:
             gh issue list --repo "Zefau/ioBroker.jarvis" --search "is:issue state:open status:Todo" --limit 9999 --json id,issueType,labels,number,state,title > issues.json
 
             # extract issues
-            ISSUES=$(cat issues.json | jq -c '.[] | [ .id, .number, [ .issueType[].name ], [ .labels[].name ]]')
+            ISSUES=$(cat issues.json | jq -c '.[] | [ .id, .number, (.issueType.name // ""), [ .labels[].name ]]')
 
             #
             cd $GITHUB_WORKSPACE
