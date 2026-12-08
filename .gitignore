@@ -1,4 +1,4 @@
 node_modules
 .dev-server/
-dev-tools/wmic.exe
 iobroker.jarvis-*.tgz
+.commitinfo

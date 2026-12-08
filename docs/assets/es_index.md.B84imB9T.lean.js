@@ -1,0 +1,1 @@
+import{_ as e,o as r,c as i,ae as t}from"./chunks/framework.DPOT11UO.js";const h=JSON.parse('{"title":"jarvis","description":"","frontmatter":{},"headers":[],"relativePath":"es/index.md","filePath":"es/index.md"}'),s={name:"es/index.md"};function o(n,a,l,d,c,_){return r(),i("div",null,[...a[0]||(a[0]=[t("",3)])])}const f=e(s,[["render",o]]);export{h as __pageData,f as default};

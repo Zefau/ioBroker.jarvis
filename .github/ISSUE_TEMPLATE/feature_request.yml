@@ -1,0 +1,23 @@
+name: Feature Request
+description: Funktionswunsch einreichen / Suggest an idea for this project
+title: ""
+labels: [":star2: feature"]
+assignees: [Zefau]
+type: Feature
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Hängt der Funktionswunsch mit einem Problem zusammen? / Is your feature request related to a problem?
+      description: Beschreibe das Problem und wie der Funktionswunsch helfen würde. / Describe the problem and how your feature request would help solve it.
+      placeholder: Beschreibe das Problem hier. / Describe the problem here.
+    validations:
+      required: false
+  - type: textarea
+    id: solution
+    attributes:
+      label: Gewünschte Lösung / Desired solution
+      description: Beschreibe, was hinzugefügt werden soll. / Describe what you would like to be added.
+      placeholder: Beschreibe die gewünschte Lösung hier. / Describe the desired solution here.
+    validations:
+      required: false

@@ -1,4 +1,4 @@
-const assert = require('assert');
+const assert = require('node:assert');
 const weatherModule = require('../../lib/jarvis.server.modules.weather');
 
 const start = new Date(2026, 11, 7).getTime();

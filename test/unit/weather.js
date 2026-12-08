@@ -1,4 +1,4 @@
-const assert = require('assert');
+const assert = require('node:assert');
 const JarvisServer = require('../../lib/jarvis.server');
 const weatherModule = require('../../lib/jarvis.server.modules.weather');
 const { mapOpenMeteoWeather, mapBrightSkyWeather } = weatherModule;

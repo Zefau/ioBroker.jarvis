@@ -1,0 +1,50 @@
+name: Bug Report
+description: Fehler melden / Create a report to help us improve
+title: ""
+labels: [":bug: bug"]
+assignees: [Zefau]
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Du kannst ein altes Layout direkt in der ioBroker-Adapterkonfiguration wiederherstellen.
+
+        You may restore an old layout directly in the ioBroker adapter configuration.
+  - type: input
+    id: version
+    attributes:
+      label: jarvis-Version / jarvis version
+      description: Welche Version von jarvis nutzt du? Bitte genaue Angabe! / Which jarvis version are you running? Please give the exact version.
+      placeholder: z. B. 3.2.0 / e.g. 3.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: Fehler der Browser-Konsole (F12) / Browser console error (F12)
+      description: Füge den Fehler oder einen Screenshot der Browser-Konsole bei. Siehe [Fehleranalyse und -Meldung](https://github.com/Zefau/ioBroker.jarvis/wiki/de-Errors). / Include the error or a screenshot of the browser console. See [error analysis and reporting](https://github.com/Zefau/ioBroker.jarvis/wiki/de-Errors).
+      placeholder: Fehler oder Konsolenausgabe hier einfügen. / Paste the error or console output here.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Fehlerbeschreibung / Describe the bug
+      description: Beschreibe den Fehler und wie er reproduziert werden kann. / Clearly describe the problem and how to reproduce it.
+      placeholder: Beschreibe den Fehler und die Schritte zur Reproduktion. / Describe the bug and the steps to reproduce it.
+    validations:
+      required: true
+  - type: upload
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Füge, wenn möglich, Screenshots zur Veranschaulichung des Fehlers bei. / If applicable, add screenshots to help explain the problem.
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        Bug-Meldungen können geschlossen werden, wenn die oben genannten Informationen fehlen.
+
+        Bug reports may be closed if the information above is not provided.

@@ -1,6 +1,6 @@
 name: Test and Release
 
-# Run this job on all pushes and pull requests 
+# Run this job on all pushes and pull requests
 # as well as tags with a semantic version
 on:
   push:
@@ -31,10 +31,11 @@ jobs:
           node-version: '24.x'
           # Uncomment the following line if your adapter cannot be installed using 'npm ci'
           # install-command: 'npm install'
-          lint: false
+          lint: true
 
   # Runs adapter tests on all supported node versions and OSes
   adapter-tests:
+    needs: [check-and-lint]
     if: contains(github.event.head_commit.message, '[skip ci]') == false
 
     runs-on: ${{ matrix.os }}
@@ -52,16 +53,26 @@ jobs:
           # install-command: 'npm install'
 
   deploy:
-    needs: [check-and-lint, adapter-tests]
-    if: github.event_name == 'release' && github.event.action == 'created'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-          registry-url: https://registry.npmjs.org/
-      - run: npm ci
-      - run: npm publish
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.npm }}
+   needs: [check-and-lint, adapter-tests]
+
+   # Trigger this step only when a commit on any branch is tagged with a version number
+   if: |
+     contains(github.event.head_commit.message, '[skip ci]') == false &&
+     github.event_name == 'push' &&
+     startsWith(github.ref, 'refs/tags/v')
+
+   runs-on: ubuntu-latest
+
+   # Write permissions are required to create Github releases
+   permissions:
+     contents: write
+
+   steps:
+     - uses: ioBroker/testing-action-deploy@v1
+       with:
+         node-version: '24.x'
+         # Uncomment the following line if your adapter cannot be installed using 'npm ci'
+         # install-command: 'npm install'
+         build: true
+         npm-token: ${{ secrets.NPM_TOKEN }}
+         github-token: ${{ secrets.GITHUB_TOKEN }}

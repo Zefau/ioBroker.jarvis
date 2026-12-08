@@ -27,11 +27,11 @@
 	},
 	"description": "jarvis - just another remarkable vis",
 	"devDependencies": {
-		"@iobroker/adapter-dev": "^1.5.0",
-		"@iobroker/dev-server": "^0.8.0",
+		"@eslint/js": "^9.39.4",
 		"@iobroker/testing": "^6.3.4",
-		"chai": "^6.3.0",
-		"mocha": "^12.0.3"
+		"@tsconfig/node24": "^24.0.6",
+		"eslint": "^10.16.0",
+		"globals": "^17.15.0"
 	},
 	"directories": {
 		"lib": "lib"
@@ -75,17 +75,17 @@
 	"license": "CC-BY-NC-ND-4.0",
 	"main": "jarvis.min.js",
 	"name": "iobroker.jarvis",
-	"version": "4.0.0-alpha.19",
+	"version": "4.0.0-alpha.20",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/Zefau/ioBroker.jarvis.git"
 	},
 	"scripts": {
 		"dev-server": "node dev-tools/run-dev-server.js",
+		"lint": "eslint .",
 		"test": "npm run test:package && npm run test:unit",
 		"test:integration": "mocha test/integration --exit",
 		"test:package": "mocha test/package --exit",
-		"test:unit": "mocha test/unit test/network.js --exit",
-		"translate": "translate-adapter"
+		"test:unit": "mocha test/unit test/network.js --exit"
 	}
 }
