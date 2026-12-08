@@ -23,6 +23,15 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.23 (2026-12-08)
+
+#### Features added (5 changes)
+- added `[v3.2.0-rc.5] App Umschalten zwischen den Instanzen?` ([#2821](https://github.com/Zefau/ioBroker.jarvis/issues/2821))
+- added `TAB Namen in der Anzeige immer UPPERCASE` ([#2269](https://github.com/Zefau/ioBroker.jarvis/issues/2269))
+- added `Introduce Themes` (`pro`, [#1542](https://github.com/Zefau/ioBroker.jarvis/issues/1542))
+- added `Alternativer Wetteranbieter` (`Module Weather`, [#1137](https://github.com/Zefau/ioBroker.jarvis/issues/1137))
+- added `Add functionality to maintain (custom) functions / eigene Gewerke hinzufügen` (`pro`, [#188](https://github.com/Zefau/ioBroker.jarvis/issues/188))
+
 ### v4.0.0-alpha.22 (2026-12-08)
 
 #### Features added (15 changes)

@@ -75,7 +75,7 @@
 	"license": "CC-BY-NC-ND-4.0",
 	"main": "jarvis.min.js",
 	"name": "iobroker.jarvis",
-	"version": "4.0.0-alpha.22",
+	"version": "4.0.0-alpha.23",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/Zefau/ioBroker.jarvis.git"

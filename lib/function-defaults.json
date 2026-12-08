@@ -1,0 +1,1050 @@
+{
+  "_defaults": {
+    "icon": "home-circle-outline",
+    "config": {
+      "_any": {
+        "display": {
+          "false": "defaults#off",
+          "true": "defaults#on"
+        },
+        "stateStyle": {
+          "true": {
+            "color": "#090",
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "battery": {
+        "unit": " %",
+        "icon": {
+          ">80": "battery-high",
+          "<=80": "battery-medium",
+          "<=30": "battery-low",
+          "<=10": "battery-outline blink",
+          "<=5": "battery-alert-variant-outline blink"
+        },
+        "iconStyle": {
+          "<=10": {
+            "color": "#900"
+          }
+        }
+      },
+      "firmware": {
+        "display": {
+          "true": "defaults#firmware#true",
+          "false": "defaults#firmware#false"
+        },
+        "icon": {
+          "true": "mdi-cog-refresh",
+          "false": "mdi-cog-outline"
+        }
+      },
+      "frost": {
+        "icon": {
+          "default": "mdi-snowflake"
+        }
+      },
+      "humidity": {
+        "unit": " %",
+        "icon": "water-percent"
+      },
+      "illuminance": {
+        "unit": " lux"
+      },
+      "level": {
+        "unit": " %"
+      },
+      "lowbattery": {
+        "icon": {
+          "true": "battery-alert-variant-outline",
+          "false": "battery-high"
+        },
+        "display": {
+          "true": "defaults#low",
+          "false": "defaults#full"
+        },
+        "stateStyle": {
+          "true": {
+            "color": "#900",
+            "fontWeight": "bold"
+          },
+          "false": {
+            "color": "#999"
+          }
+        }
+      },
+      "position": {
+        "icon": "map-marker"
+      },
+      "power": {
+        "icon": "power"
+      },
+      "config": {
+        "icon": {
+          "default": "mdi-cog"
+        }
+      },
+      "connectivity": {
+        "icon": {
+          "default": "mdi-wifi-arrow-left-right"
+        }
+      },
+      "available": {
+        "icon": {
+          "true": "lan-connect",
+          "false": "lan-disconnect"
+        },
+        "display": {
+          "true": "defaults#reachable",
+          "false": "defaults#notreachable"
+        },
+        "stateStyle": {
+          "true": {
+            "color": "#090"
+          },
+          "false": {
+            "color": "#900",
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "reachability": {
+        "icon": {
+          "true": "lan-connect",
+          "false": "lan-disconnect"
+        },
+        "display": {
+          "true": "defaults#reachable",
+          "false": "defaults#notreachable"
+        },
+        "stateStyle": {
+          "true": {
+            "color": "#090"
+          },
+          "false": {
+            "color": "#900",
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "rssi": {
+        "icon": {
+          "default": "mdi-antenna"
+        }
+      },
+      "temperature": {
+        "unit": " °C",
+        "icon": "thermometer"
+      },
+      "trigger": {
+        "icon": "power"
+      },
+      "unreach": {
+        "icon": {
+          "true": "lan-disconnect",
+          "false": "lan-connect"
+        },
+        "display": {
+          "true": "defaults#notreachable",
+          "false": "defaults#reachable"
+        },
+        "stateStyle": {
+          "true": {
+            "color": "#900",
+            "fontWeight": "bold"
+          },
+          "false": {
+            "color": "#090"
+          }
+        }
+      },
+      "wind": {
+        "unit": " km/h",
+        "icon": "weather-windy"
+      }
+    }
+  },
+  "blind": {
+    "icon": "window-shutter",
+    "config": {
+      "_any": {},
+      "level": {
+        "bodyElement": "LevelBody",
+        "actionElement": "BlindLevelAction",
+        "value": "val => typeof val === 'number' ? Math.round(val) : val",
+        "unit": " %",
+        "icon": {
+          "default": "window-shutter-open",
+          ">90": "window-shutter-open",
+          "<=90": "window-shutter"
+        }
+      },
+      "level2": {
+        "ignore": true,
+        "bodyElement": "LevelBody",
+        "actionElement": "BlindLevelAction",
+        "value": "val => typeof val === 'number' ? Math.round(val) : val",
+        "unit": " %",
+        "icon": {
+          "default": "window-shutter-open",
+          ">90": "window-shutter-open",
+          "<=90": "window-shutter"
+        }
+      },
+      "activity": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "true": "pan-vertical",
+          "false": "dots-vertical"
+        },
+        "display": {
+          "true": "blind#activity#true",
+          "false": "blind#activity#false"
+        }
+      },
+      "stop": {
+        "bodyElement": null,
+        "actionElement": "IconButtonAction",
+        "icon": {
+          "default": "mdi-stop-circle"
+        }
+      }
+    }
+  },
+  "door": {
+    "icon": "door",
+    "config": {
+      "_any": {},
+      "open": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "0": "window-closed-variant",
+          "1": "window-open-variant",
+          "false": "door-closed",
+          "true": "door-open"
+        },
+        "display": {
+          "0": "door#open#closed",
+          "1": "door#open#opened",
+          "false": "door#open#closed",
+          "true": "door#open#opened"
+        },
+        "stateStyle": {
+          "0": {
+            "color": "#999"
+          },
+          "1": {
+            "color": "#090",
+            "fontWeight": "bold"
+          },
+          "false": {
+            "color": "#999"
+          },
+          "true": {
+            "color": "#090",
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "opened": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "0": "window-closed-variant",
+          "1": "window-open-variant",
+          "false": "door-closed",
+          "true": "door-open"
+        },
+        "display": {
+          "0": "door#open#closed",
+          "1": "door#open#opened",
+          "false": "door#open#closed",
+          "true": "door#open#opened"
+        },
+        "stateStyle": {
+          "0": {
+            "color": "#999"
+          },
+          "1": {
+            "color": "#090",
+            "fontWeight": "bold"
+          },
+          "false": {
+            "color": "#999"
+          },
+          "true": {
+            "color": "#090",
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "lock": {
+        "bodyElement": null,
+        "actionElement": null
+      }
+    }
+  },
+  "fan": {
+    "icon": "fan",
+    "config": {
+      "_any": {},
+      "power": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "true": "fan",
+          "false": "fan-off"
+        }
+      }
+    }
+  },
+  "heating": {
+    "icon": "thermometer",
+    "config": {
+      "_any": {},
+      "temperature": {
+        "bodyElement": null,
+        "actionElement": null,
+        "unit": " °C",
+        "icon": "thermometer"
+      },
+      "setTemperature": {
+        "bodyElement": "LevelBody",
+        "actionElement": null,
+        "properties": {
+          "min": 0,
+          "max": 35
+        },
+        "unit": " °C",
+        "icon": "thermometer-chevron-up"
+      },
+      "humidity": {
+        "bodyElement": null,
+        "actionElement": null,
+        "unit": " %"
+      },
+      "boost": {
+        "bodyElement": null,
+        "actionElement": "IconButtonAction",
+        "icon": "radiator"
+      },
+      "boostTime": {
+        "bodyElement": null,
+        "actionElement": null,
+        "unit": "min.",
+        "icon": "clock-outline"
+      },
+      "boostState": {},
+      "frost": {},
+      "windowState": {},
+      "partyMode": {},
+      "modeAuto": {
+        "bodyElement": null,
+        "actionElement": "IconButtonAction",
+        "icon": "brightness-auto"
+      },
+      "modeManu": {},
+      "modeCurrent": {},
+      "modeLowering": {},
+      "modeControl": {
+        "icon": "list-status"
+      },
+      "valve": {
+        "unit": "%",
+        "icon": "valve"
+      },
+      "valvePosition": {},
+      "valveState": {}
+    }
+  },
+  "household": {
+    "icon": "washing-machine",
+    "config": {
+      "_any": {},
+      "power": {
+        "bodyElement": null,
+        "actionElement": "SwitchAction"
+      },
+      "consumption": {
+        "bodyElement": null,
+        "actionElement": null,
+        "unit": " W",
+        "icon": {
+          "default": "mdi-power-plug-off-outline",
+          ">0": "mdi-power-plug"
+        }
+      },
+      "meter": {
+        "bodyElement": null,
+        "actionElement": null,
+        "unit": " W",
+        "icon": {
+          "default": "mdi-power-plug-off-outline",
+          ">0": "mdi-power-plug"
+        }
+      }
+    }
+  },
+  "light": {
+    "icon": "lightbulb-on",
+    "config": {
+      "_any": {},
+      "on": {
+        "ignore": true,
+        "substitute": true,
+        "bodyElement": null,
+        "actionElement": "SwitchAction",
+        "icon": {
+          "true": "lightbulb-on",
+          "false": "lightbulb-off-outline"
+        }
+      },
+      "power": {
+        "bodyElement": null,
+        "actionElement": "SwitchAction",
+        "icon": {
+          "true": "lightbulb-on",
+          "false": "lightbulb-off-outline"
+        }
+      },
+      "state": {
+        "ignore": true,
+        "bodyElement": null,
+        "actionElement": "SwitchAction",
+        "icon": {
+          "true": "lightbulb-on",
+          "false": "lightbulb-off-outline"
+        }
+      },
+      "Relay0": {
+        "ignore": true,
+        "bodyElement": null,
+        "actionElement": "SwitchAction",
+        "icon": {
+          "true": "lightbulb-on",
+          "false": "lightbulb-off-outline"
+        }
+      },
+      "Relay1": {
+        "ignore": true,
+        "bodyElement": null,
+        "actionElement": "SwitchAction",
+        "icon": {
+          "true": "lightbulb-on",
+          "false": "lightbulb-off-outline"
+        }
+      },
+      "dimmer": {
+        "ignore": true,
+        "bodyElement": "LevelBody",
+        "actionElement": null,
+        "value": "val => val > 0 && val <= 1 ? val * 100 : val",
+        "unit": "val => val > 0 ? \" %\" : null",
+        "stateStyle": {
+          "0": {
+            "color": "#999"
+          },
+          "default": {}
+        },
+        "icon": {
+          "0": "lightbulb-off-outline",
+          "default": "lightbulb-on"
+        },
+        "display": {
+          "0": "light#level#off"
+        }
+      },
+      "brightness": {
+        "ignore": true,
+        "bodyElement": "LevelBody",
+        "actionElement": null,
+        "value": "val => val > 0 && val <= 1 ? val * 100 : val",
+        "unit": "val => val > 0 ? \" %\" : null",
+        "stateStyle": {
+          "0": {
+            "color": "#999"
+          },
+          "default": {}
+        },
+        "icon": {
+          "0": "lightbulb-off-outline",
+          "default": "lightbulb-on"
+        },
+        "display": {
+          "0": "light#level#off"
+        }
+      },
+      "level": {
+        "substitute": true,
+        "bodyElement": "LevelBody",
+        "actionElement": null,
+        "value": "val => val > 0 && val <= 1 ? val * 100 : val",
+        "unit": "val => val > 0 ? \" %\" : null",
+        "stateStyle": {
+          "0": {
+            "color": "#999"
+          },
+          "default": {}
+        },
+        "icon": {
+          "0": "lightbulb-off-outline",
+          "default": "lightbulb-on"
+        },
+        "display": {
+          "0": "light#level#off"
+        }
+      },
+      "ct": {
+        "substitute": true,
+        "bodyElement": "LevelBody",
+        "actionElement": null,
+        "properties": {
+          "min": 2000,
+          "max": 6500
+        },
+        "icon": {
+          "default": "thermometer"
+        },
+        "unit": " °K"
+      },
+      "colortemp": {
+        "ignore": true,
+        "bodyElement": "LevelBody",
+        "actionElement": null,
+        "properties": {
+          "min": 2000,
+          "max": 6500
+        },
+        "icon": {
+          "default": "thermometer"
+        },
+        "unit": " °K"
+      },
+      "colortemperature": {
+        "ignore": true,
+        "bodyElement": "LevelBody",
+        "actionElement": null,
+        "properties": {
+          "min": 2000,
+          "max": 6500
+        },
+        "icon": {
+          "default": "thermometer"
+        },
+        "unit": " °K"
+      },
+      "hue": {
+        "bodyElement": "LightHueBody",
+        "actionElement": "LightColorState",
+        "icon": {
+          "default": "palette"
+        },
+        "unit": " °"
+      },
+      "rgb": {
+        "bodyElement": "LightColorBody",
+        "actionElement": "LightColorState",
+        "icon": {
+          "default": "palette"
+        }
+      },
+      "hsv": {
+        "substitute": true,
+        "bodyElement": "LightColorBody",
+        "actionElement": "LightColorState",
+        "icon": {
+          "default": "palette"
+        }
+      },
+      "hex": {
+        "bodyElement": "LightColorBody",
+        "actionElement": "LightColorState",
+        "icon": {
+          "default": "palette"
+        }
+      }
+    }
+  },
+  "location": {
+    "icon": "map-marker",
+    "config": {
+      "_any": {},
+      "position": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": "map-marker"
+      },
+      "presence": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "true": "map-marker-radius",
+          "false": "map-marker-remove-outline"
+        },
+        "display": {
+          "true": "location#presence#true",
+          "false": "location#presence#false"
+        }
+      },
+      "users": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "": "account-group-outline",
+          "default": "account-group"
+        },
+        "display": {
+          "": "location#users#empty"
+        }
+      }
+    }
+  },
+  "motion": {
+    "icon": "motion-sensor",
+    "config": {
+      "_any": {},
+      "motion": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "true": "motion-sensor",
+          "false": "motion-sensor-off"
+        }
+      },
+      "presence": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "true": "motion-sensor",
+          "false": "motion-sensor-off"
+        }
+      }
+    }
+  },
+  "mower": {
+    "icon": "robot-mower",
+    "config": {
+      "_any": {}
+    }
+  },
+  "scenes": {
+    "icon": "auto-fix",
+    "config": {}
+  },
+  "sensor": {
+    "icon": "mdi-thermometer",
+    "config": {
+      "_any": {},
+      "temperature": {
+        "unit": " °C",
+        "icon": "mdi-thermometer"
+      },
+      "humidity": {
+        "unit": " %"
+      },
+      "battery": {
+        "unit": " %",
+        "icon": {
+          ">80": "battery-high",
+          "<=80": "battery-medium",
+          "<=30": "battery-low",
+          "<=10": "battery-outline blink",
+          "<=5": "battery-alert-variant-outline blink"
+        },
+        "iconStyle": {
+          "<=10": {
+            "color": "#900"
+          }
+        }
+      },
+      "illumination": {
+        "unit": " lux",
+        "icon": "mdi-brightness-7"
+      },
+      "pressure": {
+        "unit": " hPa",
+        "icon": "mdi-air-purifier"
+      }
+    }
+  },
+  "server": {
+    "icon": "server-network",
+    "config": {
+      "_any": {},
+      "power": {
+        "icon": {
+          "true": "server-network",
+          "false": "server-network-off"
+        }
+      }
+    }
+  },
+  "smoke": {
+    "icon": "mdi-smoke-detector",
+    "config": {
+      "_any": {},
+      "alarm": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "0": "mdi-alarm-light-outline",
+          "1": "mdi-alarm-light",
+          "2": "mdi-alarm-light",
+          "3": "mdi-alarm-light",
+          "true": "mdi-alarm-light",
+          "false": "mdi-alarm-light-outline"
+        }
+      }
+    }
+  },
+  "socket": {
+    "icon": "power-socket-eu",
+    "config": {
+      "_any": {},
+      "power": {
+        "bodyElement": null,
+        "actionElement": "SwitchAction"
+      },
+      "consumption": {
+        "bodyElement": null,
+        "actionElement": null,
+        "unit": " W",
+        "icon": {
+          "default": "mdi-power-plug-off-outline",
+          ">0": "mdi-power-plug"
+        }
+      },
+      "meter": {
+        "bodyElement": null,
+        "actionElement": null,
+        "unit": " W",
+        "icon": {
+          "default": "mdi-power-plug-off-outline",
+          ">0": "mdi-power-plug"
+        }
+      }
+    }
+  },
+  "speaker": {
+    "icon": "speaker",
+    "config": {
+      "_any": {}
+    }
+  },
+  "switch": {
+    "icon": "light-switch",
+    "config": {
+      "power": {
+        "bodyElement": null,
+        "actionElement": "SwitchAction"
+      }
+    }
+  },
+  "tv": {
+    "icon": "television",
+    "config": {
+      "_any": {},
+      "power": {
+        "icon": {
+          "true": "television-clean",
+          "false": "television-off"
+        }
+      }
+    }
+  },
+  "user": {
+    "icon": "account",
+    "config": {
+      "_any": {},
+      "position": {
+        "icon": "map-marker"
+      },
+      "location": {
+        "icon": "account"
+      },
+      "battery": {}
+    }
+  },
+  "vacuum": {
+    "icon": "robot-vacuum",
+    "config": {
+      "_any": {}
+    }
+  },
+  "weather-station": {
+    "icon": "weather-partly-snowy-rainy",
+    "config": {
+      "_any": {},
+      "humidity": {},
+      "wind": {},
+      "temperature": {},
+      "rain": {
+        "icon": "mdi-weather-pouring"
+      },
+      "illumination": {
+        "icon": "mdi-brightness-7"
+      },
+      "sunshineduration": {
+        "icon": "mdi-weather-sunny"
+      }
+    }
+  },
+  "window": {
+    "icon": "window-closed-variant",
+    "config": {
+      "_any": {},
+      "open": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "0": "window-closed-variant",
+          "1": "window-open-variant",
+          "false": "window-closed-variant",
+          "true": "window-open-variant"
+        },
+        "display": {
+          "0": "window#open#closed",
+          "1": "window#open#opened",
+          "2": "window#open#opened",
+          "false": "window#open#closed",
+          "true": "window#open#opened"
+        },
+        "stateStyle": {
+          "0": {
+            "color": "#999"
+          },
+          "1": {
+            "color": "#090",
+            "fontWeight": "bold"
+          },
+          "false": {
+            "color": "#999"
+          },
+          "true": {
+            "color": "#090",
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "opened": {
+        "ignore": true,
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "0": "window-closed-variant",
+          "1": "window-open-variant",
+          "false": "window-closed-variant",
+          "true": "window-open-variant"
+        },
+        "display": {
+          "0": "window#open#closed",
+          "1": "window#open#opened",
+          "2": "window#open#opened",
+          "false": "window#open#closed",
+          "true": "window#open#opened"
+        },
+        "stateStyle": {
+          "0": {
+            "color": "#999"
+          },
+          "1": {
+            "color": "#090",
+            "fontWeight": "bold"
+          },
+          "false": {
+            "color": "#999"
+          },
+          "true": {
+            "color": "#090",
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "window": {
+        "ignore": true,
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "0": "window-closed-variant",
+          "1": "window-open-variant",
+          "false": "window-closed-variant",
+          "true": "window-open-variant"
+        },
+        "display": {
+          "0": "window#open#closed",
+          "1": "window#open#opened",
+          "2": "window#open#opened",
+          "false": "window#open#closed",
+          "true": "window#open#opened"
+        },
+        "stateStyle": {
+          "0": {
+            "color": "#999"
+          },
+          "1": {
+            "color": "#090",
+            "fontWeight": "bold"
+          },
+          "false": {
+            "color": "#999"
+          },
+          "true": {
+            "color": "#090",
+            "fontWeight": "bold"
+          }
+        }
+      }
+    }
+  },
+  "window-electrical": {
+    "icon": "window-closed",
+    "config": {
+      "_any": {},
+      "open": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "0": "window-closed-variant",
+          "1": "window-open-variant",
+          "false": "window-closed-variant",
+          "true": "window-open-variant"
+        },
+        "display": {
+          "0": "window#open#closed",
+          "1": "window#open#opened",
+          "2": "window#open#opened",
+          "false": "window#open#closed",
+          "true": "window#open#opened"
+        },
+        "stateStyle": {
+          "0": {
+            "color": "#999"
+          },
+          "1": {
+            "color": "#090",
+            "fontWeight": "bold"
+          },
+          "false": {
+            "color": "#999"
+          },
+          "true": {
+            "color": "#090",
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "opened": {
+        "ignore": true,
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "0": "window-closed-variant",
+          "1": "window-open-variant",
+          "false": "window-closed-variant",
+          "true": "window-open-variant"
+        },
+        "display": {
+          "0": "window#open#closed",
+          "1": "window#open#opened",
+          "2": "window#open#opened",
+          "false": "window#open#closed",
+          "true": "window#open#opened"
+        },
+        "stateStyle": {
+          "0": {
+            "color": "#999"
+          },
+          "1": {
+            "color": "#090",
+            "fontWeight": "bold"
+          },
+          "false": {
+            "color": "#999"
+          },
+          "true": {
+            "color": "#090",
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "window": {
+        "ignore": true,
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "0": "window-closed-variant",
+          "1": "window-open-variant",
+          "false": "window-closed-variant",
+          "true": "window-open-variant"
+        },
+        "display": {
+          "0": "window#open#closed",
+          "1": "window#open#opened",
+          "2": "window#open#opened",
+          "false": "window#open#closed",
+          "true": "window#open#opened"
+        },
+        "stateStyle": {
+          "0": {
+            "color": "#999"
+          },
+          "1": {
+            "color": "#090",
+            "fontWeight": "bold"
+          },
+          "false": {
+            "color": "#999"
+          },
+          "true": {
+            "color": "#090",
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "level": {
+        "bodyElement": "LevelBody",
+        "actionElement": "BlindLevelAction",
+        "value": "val => typeof val === 'number' ? Math.round(val) : val",
+        "unit": " %",
+        "icon": {
+          "default": "window-shutter-open",
+          ">90": "window-shutter-open",
+          "<=90": "window-shutter"
+        }
+      },
+      "level2": {
+        "ignore": true,
+        "bodyElement": "LevelBody",
+        "actionElement": "BlindLevelAction",
+        "value": "val => typeof val === 'number' ? Math.round(val) : val",
+        "unit": " %",
+        "icon": {
+          "default": "window-shutter-open",
+          ">90": "window-shutter-open",
+          "<=90": "window-shutter"
+        }
+      },
+      "activity": {
+        "bodyElement": null,
+        "actionElement": null,
+        "icon": {
+          "true": "pan-vertical",
+          "false": "dots-vertical"
+        },
+        "display": {
+          "true": "blind#activity#true",
+          "false": "blind#activity#false"
+        }
+      },
+      "stop": {
+        "bodyElement": null,
+        "actionElement": "IconButtonAction",
+        "icon": {
+          "default": "mdi-stop-circle"
+        }
+      }
+    }
+  }
+}

@@ -1,78 +1,79 @@
-const { exec } = require('node:child_process');
+const { execFileSync } = require('node:child_process');
 
-// get args
-const args = process.argv;
-let [,, version, input, f ] = args;
-console.log(version, input, f);
+const [,, version, input ] = process.argv;
 
-// no input given
-if (!input) {
-	process.exitCode = 0;
-}
-
-// exec callback
-const execFn = (error, stdout, stderr) => {
-	if (error) {
-		console.error(`exec error: ${error}`);
-		process.exitCode = 1;
-		return;
-	}
-
-	console.log(`stdout: ${stdout}`);
-	console.error(`stderr: ${stderr}`);
-}
-
-if (input) try {
-	// parse fields
-	/*
-	const fields = JSON.parse(f);
-	const released = version.indexOf('-') !== -1 ? version.substr(0, version.indexOf('-')) : version;
-	const v = fields.find(f => f.name === released);
-	*/
-
-	// parse issues
-	input = input.replace(/\]( |\n)\[/gim, '];[').split(';');
-	input.forEach(line => {
-		const [ gid, issueId, issueType, labels ] = JSON.parse(line);
-		console.log(gid, issueId, issueType, labels);
-
-		// comment for BUG (default)
-		let comment = 'Die Version `' + version + '` sollte den Fehler beheben - bitte einmal prüfen. Sofern es behoben ist, gerne das Issue schließen.<br /><hr />The version `' + version + '` should fix the bug - please verify. If the bug has been solved, you may close the issue.';
-
-		// comment for FEATURE REQUEST
-		if (issueType.toLowerCase() === "feature") {
-			comment = 'Dieser Feature Request wurde mit `' + version + '` implementiert. Bitte bestätigen und auf Fehler prüfen. Wenn alles in Ordnung ist, gerne das Issue schließen.<br /><hr />This feature request has been implemented with `' + version + '`. Please verify and test the feature for any bugs. If everything works as expected, you may close the issue.';
+const statusQuery = `
+	query($issueId: ID!) {
+		node(id: $issueId) {
+			... on Issue {
+				repository {
+					planningStatuses(first: 100) {
+						nodes { id name }
+						pageInfo { hasNextPage }
+					}
+				}
+			}
 		}
+	}
+`;
 
-		// add comment
-		exec("gh api graphql -F issueId='" + gid + "' -F comment='" + comment + "' -f query=' \
-			mutation UpdateIssue_AddComment($issueId: ID!, $comment: String!) { \
-				addComment(input: { \
-					body: $comment \
-					subjectId: $issueId \
-				}) { \
-					clientMutationId \
-					subject { id } \
-				} \
-			}'", execFn);
+const commentMutation = `
+	mutation($issueId: ID!, $comment: String!) {
+		addComment(input: { body: $comment, subjectId: $issueId }) {
+			subject { id }
+		}
+	}
+`;
 
-		// change issue status
-		exec("gh api graphql -F issueId='" + gid + "' -f status='IN_PROGRESS' -f query=' \
-			mutation($issueId: ID!, $status: IssueStatus!) { \
-				setIssueStatus(input: { \
-					issueId: $issueId, \
-					status: $status \
-				}) { \
-					issue { \
-						id \
-						status { \
-							name \
-						} \
-					} \
-				} \
-			}'", execFn);
-	});
+const statusMutation = `
+	mutation($issueId: ID!, $statusId: ID!) {
+		setIssueStatus(input: { issueId: $issueId, statusId: $statusId }) {
+			issue { id status { name } }
+		}
+	}
+`;
+
+/**
+ * Runs a GraphQL operation through the authenticated GitHub CLI.
+ * @param {string} query GraphQL operation.
+ * @param {string[]} fields GraphQL variables formatted as name=value.
+ * @returns {object} Parsed GraphQL response.
+ */
+function graphql(query, fields) {
+	const args = [ 'api', 'graphql', '-H', 'X-Github-Next-Global-ID: 1', '-f', `query=${query}` ];
+	fields.forEach(field => args.push('-f', field));
+
+	return JSON.parse(execFileSync('gh', args, { encoding: 'utf8' }));
 }
-catch (error) {
-	console.log(error, input);
+
+if (input) {
+	try {
+		const lines = input.replace(/\]( |\r?\n)\[/gim, '];[').split(';');
+
+		for (const line of lines) {
+			const [ gid, issueId, issueTypes, labels ] = JSON.parse(line);
+			console.log(gid, issueId, issueTypes, labels);
+
+			const response = graphql(statusQuery, [ `issueId=${gid}` ]);
+			const statuses = response.data?.node?.repository?.planningStatuses;
+			const status = statuses?.nodes?.find(item => item.name.toLowerCase() === 'in progress');
+
+			if (!status) {
+				throw new Error(`Could not find the In progress status for issue ${issueId}${statuses?.pageInfo?.hasNextPage ? ' in the first 100 statuses' : ''}`);
+			}
+
+			let comment = 'Die Version `' + version + '` sollte den Fehler beheben - bitte einmal prüfen. Sofern es behoben ist, gerne das Issue schließen.<br /><br />Hinsichtlich der Anwendung ggf. die Dokumentation via https://zefau.github.io/ioBroker.jarvis/de/ aufrufen.<br /><hr />The version `' + version + '` should fix the bug - please verify. If the bug has been solved, you may close the issue.<br /><br />For application usage, refer to the documentation at https://zefau.github.io/ioBroker.jarvis/en/.';
+
+			if (issueTypes.some(type => type.toLowerCase() === 'feature')) {
+				comment = 'Dieser Feature Request wurde mit `' + version + '` implementiert. Bitte bestätigen und auf Fehler prüfen. Wenn alles in Ordnung ist, gerne das Issue schließen.<br /><br />Hinsichtlich der Anwendung ggf. die Dokumentation via https://zefau.github.io/ioBroker.jarvis/de/ aufrufen.<br /><hr />This feature request has been implemented with `' + version + '`. Please verify and test the feature for any bugs. If everything works as expected, you may close the issue.<br /><br />For application usage, refer to the documentation at https://zefau.github.io/ioBroker.jarvis/en/.';
+			}
+
+			graphql(commentMutation, [ `issueId=${gid}`, `comment=${comment}` ]);
+			graphql(statusMutation, [ `issueId=${gid}`, `statusId=${status.id}` ]);
+		}
+	}
+	catch (error) {
+		console.error('Failed to process issues:', error);
+		process.exitCode = 1;
+	}
 }

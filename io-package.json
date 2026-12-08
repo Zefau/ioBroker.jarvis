@@ -1,7 +1,7 @@
 {
 	"common": {
 		"name": "jarvis",
-		"version": "4.0.0-alpha.22",
+		"version": "4.0.0-alpha.23",
 		"titleLang": {
 			"en": "jarvis - just another remarkable vis",
 			"uk": "jarvis - just another remarkable vis",
@@ -52,6 +52,9 @@
 			},
 			"4.0.0-alpha.22": {
 				"en": "\n#### Features added (15 changes)\n- added `Send Android device data to ioBroker` ([#2994](https://github.com/Zefau/ioBroker.jarvis/issues/2994))\n- added `Onboarding Tour for Configuration` ([#2993](https://github.com/Zefau/ioBroker.jarvis/issues/2993))\n- added `Update \"Weather\" module/widget` (`Module Weather`, [#2968](https://github.com/Zefau/ioBroker.jarvis/issues/2968))\n- added `Abschaltung API Wetter.com` (`Module Weather`, [#2962](https://github.com/Zefau/ioBroker.jarvis/issues/2962))\n- added `NPM is revoking classic tokens - Migration to Trusted Publishing recommended until early November 2025` ([#2939](https://github.com/Zefau/ioBroker.jarvis/issues/2939))\n- added `Benachrichtigungen: Button zum Löschen aller Benachrichtungen` (`System: Notifications`, [#2499](https://github.com/Zefau/ioBroker.jarvis/issues/2499))\n- added `Battery-Level ermitteln` (`App Android :robot:`, [#2151](https://github.com/Zefau/ioBroker.jarvis/issues/2151))\n- added `Notification löschen  / Popup schließen durch Aktion` (`pro`, `System: Notifications`, [#2107](https://github.com/Zefau/ioBroker.jarvis/issues/2107))\n- added `Notifications: Add button / option to clean up all notifications (within a time range)` (`System: Notifications`, [#1717](https://github.com/Zefau/ioBroker.jarvis/issues/1717))\n- added `Notifications deaktivieren` (`System: Notifications`, [#1529](https://github.com/Zefau/ioBroker.jarvis/issues/1529))\n- added `Notification` (`pro`, `System: Notifications`, [#1167](https://github.com/Zefau/ioBroker.jarvis/issues/1167))\n- added `Integrate CircleSlider` ([#860](https://github.com/Zefau/ioBroker.jarvis/issues/860))\n- added `Notification new option for tone (info,alarm,mp3 with timeperiod)` (`pro`, `System: Notifications`, [#707](https://github.com/Zefau/ioBroker.jarvis/issues/707))\n- added `Notification improvements` (`pro`, `System: Notifications`, [#639](https://github.com/Zefau/ioBroker.jarvis/issues/639))\n- added `Modul - Thermostat` ([#402](https://github.com/Zefau/ioBroker.jarvis/issues/402))\n"
+			},
+			"4.0.0-alpha.23": {
+				"en": "\n#### Features added (5 changes)\n- added `[v3.2.0-rc.5] App Umschalten zwischen den Instanzen?` ([#2821](https://github.com/Zefau/ioBroker.jarvis/issues/2821))\n- added `TAB Namen in der Anzeige immer UPPERCASE` ([#2269](https://github.com/Zefau/ioBroker.jarvis/issues/2269))\n- added `Introduce Themes` (`pro`, [#1542](https://github.com/Zefau/ioBroker.jarvis/issues/1542))\n- added `Alternativer Wetteranbieter` (`Module Weather`, [#1137](https://github.com/Zefau/ioBroker.jarvis/issues/1137))\n- added `Add functionality to maintain (custom) functions / eigene Gewerke hinzufügen` (`pro`, [#188](https://github.com/Zefau/ioBroker.jarvis/issues/188))\n"
 			}
 		},
 		"tier": 3,
@@ -205,6 +208,18 @@
 			}
 		},
 		{
+			"_id": "functions",
+			"type": "state",
+			"common": {
+				"name": "Functions",
+				"role": "json",
+				"type": "string",
+				"read": true,
+				"write": true,
+				"def": ""
+			}
+		},
+		{
 			"_id": "devices",
 			"type": "state",
 			"common": {
@@ -214,6 +229,18 @@
 				"read": true,
 				"write": true,
 				"def": "{\"version\":3.2,\"signature\":7813676603462119,\"devices\":{}}"
+			}
+		},
+		{
+			"_id": "themes",
+			"type": "state",
+			"common": {
+				"name": "Themes",
+				"role": "json",
+				"type": "string",
+				"read": true,
+				"write": true,
+				"def": "{\"version\":4,\"signature\":null,\"themes\":[{\"id\":\"smoked-copper-glass\",\"name\":\"Smoked Copper Glass\",\"primary\":\"#b65c36\",\"secondary\":\"#8b9ba5\",\"accent\":\"#d3c3ab\",\"darkMode\":\"on\",\"styles\":\"\\n.body--dark {\\n\\t--jarvis-background: #181717;\\n\\t--jarvis-surface: rgba(37, 34, 33, .9);\\n\\t--jarvis-border: rgba(211, 132, 83, .35);\\n\\t--jarvis-highlight: rgba(211, 132, 83, .16);\\n\\t--jarvis-shadow: 0 12px 32px rgba(0, 0, 0, .24);\\n\\t--jarvis-nav-surface: #211e1d;\\n\\t--jarvis-nav-text: #f3eae4;\\n\\t--jarvis-nav-muted: #cbbdb5;\\n\\t--jarvis-nav-selected: #493328;\\n}\\n\\n.body--dark .q-layout {\\n\\tbackground: radial-gradient(ellipse at 70% 0%, #49362e 0%, #211e1d 40%, #181717 100%);\\n}\\n\\n.body--dark .paper,\\n.body--dark .jarvis-widget-container.tile {\\n\\tbackground: var(--jarvis-surface);\\n\\tborder: 1px solid var(--jarvis-border);\\n\\tborder-radius: 8px;\\n\\tbox-shadow: var(--jarvis-shadow);\\n\\t-webkit-backdrop-filter: blur(12px);\\n\\tbackdrop-filter: blur(12px);\\n}\\n\\n.body--dark .jarvis-widget {\\n\\tbackground: transparent;\\n\\tborder-radius: inherit;\\n}\\n\\n.body--dark .jarvis-widget-header .text-h6::before {\\n\\tcontent: '';\\n\\tdisplay: block;\\n\\twidth: 28px;\\n\\theight: 2px;\\n\\tmargin-bottom: 6px;\\n\\tbackground: #d38453;\\n}\\n\\n.body--dark .jarvis-widget-header .text-h6 {\\n\\tcolor: #f5ebe5;\\n}\\n\\n.body--dark .jarvis-widget-icon {\\n\\tbackground: rgba(211, 132, 83, .17);\\n\\tcolor: #edac83;\\n}\\n\\n.body--dark .jarvis-widget .q-separator {\\n\\tbackground: rgba(211, 181, 163, .19);\\n}\\n\\n.body--dark .icon-wind-direction:not(.wind-icon--dark) {\\n\\tcolor: #d3c3ab;\\n}\\n\\n.body--dark a:not(.q-tab),\\n.body--dark a:not(.q-tab):visited {\\n\\tcolor: #edac83;\\n}\\n\\n.body--dark .text-primary {\\n\\tcolor: #edac83 !important;\\n}\\n\\n.body--dark .jarvis-sidebar-container,\\n.body--dark .jarvis-tabs-container {\\n\\tborder-color: var(--jarvis-border);\\n}\\n\",\"stylesEnabled\":true},{\"id\":\"midnight-cyan\",\"name\":\"Midnight Cyan\",\"primary\":\"#00c5e8\",\"secondary\":\"#8abfe0\",\"accent\":\"#f4b24e\",\"darkMode\":\"on\",\"styles\":\".body--dark {\\n\\t--jarvis-background: #03172b;\\n\\t--jarvis-surface: #06233c;\\n\\t--jarvis-border: #075278;\\n\\t--jarvis-highlight: rgba(0, 197, 232, .13);\\n\\t--jarvis-shadow: 0 8px 20px rgba(0, 9, 20, .2);\\n\\t--jarvis-nav-surface: #041a30;\\n\\t--jarvis-nav-text: #d7edfa;\\n\\t--jarvis-nav-muted: #9dc5de;\\n\\t--jarvis-nav-selected: #063554;\\n}\\n\\n.body--dark .q-layout {\\n\\tbackground: linear-gradient(135deg, #04192e, #05243d);\\n}\\n\\n.body--dark .q-header,\\n.body--dark .q-footer,\\n.body--dark .jarvis-sidebar-container,\\n.body--dark .jarvis-tabs-container {\\n\\tbackground: var(--jarvis-nav-surface);\\n\\tborder-color: var(--jarvis-border);\\n}\\n\\n.body--dark .paper,\\n.body--dark .jarvis-widget-container.tile {\\n\\tbackground: var(--jarvis-surface);\\n\\tborder: 1px solid var(--jarvis-border);\\n\\tborder-radius: 6px;\\n\\tbox-shadow: var(--jarvis-shadow);\\n}\\n\\n.body--dark .jarvis-widget {\\n\\tbackground: transparent;\\n\\tborder-radius: inherit;\\n}\\n\\n.body--dark .jarvis-widget-header .text-h6 {\\n\\tcolor: #d7edfa;\\n}\\n\\n.body--dark .jarvis-widget-icon {\\n\\tbackground: rgba(0, 197, 232, .1);\\n\\tcolor: #00c5e8;\\n}\\n\\n.body--dark .jarvis-widget-header + .q-separator {\\n\\tbackground: linear-gradient(to right, #00c5e8 0 28px, #075278 28px);\\n\\theight: 1px;\\n}\\n\\n.body--dark .jarvis-widget .q-item + .q-item {\\n\\tborder-top: 1px solid rgba(95, 169, 205, .14);\\n}\\n\\n.body--dark a:not(.q-tab),\\n.body--dark a:not(.q-tab):visited {\\n\\tcolor: #65daf0;\\n}\\n\\n.body--dark ::selection {\\n\\tbackground: #087da1;\\n\\tcolor: #fff;\\n}\\n\",\"stylesEnabled\":true}]}"
 			}
 		},
 		{
