@@ -2,18 +2,6 @@
 # ioBroker.jarvis
 jarvis - just another remarkable vis
 
-The Weather module uses original vector weather and wind-direction icons with palettes for light and dark backgrounds, available for every provider. Existing icon-set selections continue to work: the former white set uses the dark-background palette; the other sets use the light-background palette. Provider conditions are grouped into shared symbols, including day/night, fog, precipitation and storms.
-
-Weather providers include OpenWeatherMap, Open-Meteo, Bright Sky, DasWetter.com (legacy API) and Meteored (the current DasWetter.com API). All provide weather and wind data; gusts and hourly forecast coverage depend on the provider and plan. The legacy DasWetter option retains its saved `wetter.com` identifier; it is unrelated to wetter.com.
-
-For Meteored, activate API v2 in the [Meteored dashboard](https://dashboard.meteored.com/de/api), then configure the API key and a location hash obtained through the dashboard's location-search API documentation. The old affiliate ID and location ID cannot be reused. Jarvis requests daily and hourly v2 forecasts and symbol metadata in the adapter, caches responses until their advertised expiry and renders its own icons without downloading provider artwork. The basic plan's hourly forecast may cover only the first day; later days still show daily weather and wind. Meteored condition descriptions currently retain the API's English wording.
-
-WebSocket connections negotiate per-message compression when supported by the client. Outgoing server messages below 256 bytes are sent uncompressed; compression trades additional CPU work for reduced network traffic. Remote connections also require an updated proxy.
-
-State subscriptions also opt in to a compact format that omits duplicate state IDs. Older clients continue to receive the original format; when client instances share an ID, updates use the original format until all instances support the compact format.
-
-History graphs load a full snapshot, then refresh unaggregated history incrementally with a five-minute overlap. A full reconciliation runs after reconnecting and after at least 24 hours and ten incremental refreshes; aggregated or capped results use full refreshes. Changes older than the overlap may not appear until reconciliation. Older clients continue to receive full snapshots.
-
 ![github](https://img.shields.io/github/package-json/v/Zefau/ioBroker.jarvis/master?color=orange&label=github)
 ![latest](https://img.shields.io/npm/v/iobroker.jarvis.svg?color=blue&label=latest)
 ![stable](https://iobroker.live/badges/jarvis-stable.svg)
