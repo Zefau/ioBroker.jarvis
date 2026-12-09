@@ -7,6 +7,7 @@ export default [
 			'.dev-server/**',
 			'admin/**/*.min.js',
 			'admin/lib/**',
+			'docs/**',
 			'jarvis.min.js',
 			'www/**'
 		]

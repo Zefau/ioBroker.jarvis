@@ -23,6 +23,11 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.24 (2026-12-09)
+
+#### Features added (1 changes)
+- added `add option to secure page / tab via PIN or password` (`pro`, [#965](https://github.com/Zefau/ioBroker.jarvis/issues/965))
+
 ### v4.0.0-alpha.23 (2026-12-08)
 
 #### Features added (5 changes)
@@ -86,15 +91,6 @@ jarvis - just another remarkable vis
 - added `Notification` (`pro`, `System: Notifications`, [#1167](https://github.com/Zefau/ioBroker.jarvis/issues/1167))
 - added `Integrate CircleSlider` ([#860](https://github.com/Zefau/ioBroker.jarvis/issues/860))
 - added `Notification new option for tone (info,alarm,mp3 with timeperiod)` (`pro`, `System: Notifications`, [#707](https://github.com/Zefau/ioBroker.jarvis/issues/707))
-- added `Notification improvements` (`pro`, `System: Notifications`, [#639](https://github.com/Zefau/ioBroker.jarvis/issues/639))
-- added `Modul - Thermostat` ([#402](https://github.com/Zefau/ioBroker.jarvis/issues/402))
-
-### v4.0.0-alpha.19 (2026-12-08)
-
-#### Features added (5 changes)
-- added `Update "Weather" module/widget` (`Module Weather`, [#2968](https://github.com/Zefau/ioBroker.jarvis/issues/2968))
-- added `Notifications deaktivieren` (`System: Notifications`, [#1529](https://github.com/Zefau/ioBroker.jarvis/issues/1529))
-- added `Integrate CircleSlider` ([#860](https://github.com/Zefau/ioBroker.jarvis/issues/860))
 - added `Notification improvements` (`pro`, `System: Notifications`, [#639](https://github.com/Zefau/ioBroker.jarvis/issues/639))
 - added `Modul - Thermostat` ([#402](https://github.com/Zefau/ioBroker.jarvis/issues/402))
 
