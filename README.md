@@ -23,6 +23,14 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.29 (2026-12-09)
+
+#### HIGHLIGHTS of this Release (1 changes)
+- added `Button Confirmation pop up` (`Component: ButtonAction`, [#2382](https://github.com/Zefau/ioBroker.jarvis/issues/2382))
+
+#### Features added (1 changes)
+- added `v3: InputAction Option Secure Input` (`Component: InputAction`, [#1136](https://github.com/Zefau/ioBroker.jarvis/issues/1136))
+
 ### v4.0.0-alpha.28 (2026-12-09)
 
 #### Features added (1 changes)
@@ -39,11 +47,6 @@ No changelog available for this release.
 #### HIGHLIGHTS of this Release (2 changes)
 - added `Tabs oder Seiten ausblenden` ([#1249](https://github.com/Zefau/ioBroker.jarvis/issues/1249))
 - added `ButtonAction with PIN support` (`pro`, [#84](https://github.com/Zefau/ioBroker.jarvis/issues/84))
-
-### v4.0.0-alpha.24 (2026-12-09)
-
-#### Features added (1 changes)
-- added `add option to secure page / tab via PIN or password` (`pro`, [#965](https://github.com/Zefau/ioBroker.jarvis/issues/965))
 
 ### v3.1.6 (2023-05-22)
 
