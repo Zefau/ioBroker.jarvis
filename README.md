@@ -23,6 +23,13 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.30 (2026-12-09)
+
+#### Features added (3 changes)
+- added `Datenpunkt Stil basierend auf Ack flag` (`pro`, `binding :link:`, [#2860](https://github.com/Zefau/ioBroker.jarvis/issues/2860))
+- added `Binding für CustomTextBody einführen` (`pro`, `binding :link:`, `Component: CustomTextBody`, [#2564](https://github.com/Zefau/ioBroker.jarvis/issues/2564))
+- added `Text als Body Datenpunkt darstellen` (`binding :link:`, `Component: CustomTextBody`, [#1078](https://github.com/Zefau/ioBroker.jarvis/issues/1078))
+
 ### v4.0.0-alpha.29 (2026-12-09)
 
 #### HIGHLIGHTS of this Release (1 changes)
@@ -41,12 +48,6 @@ No changelog available for this release.
 
 ### v4.0.0-alpha.26 (2026-12-09)
 No changelog available for this release.
-
-### v4.0.0-alpha.25 (2026-12-09)
-
-#### HIGHLIGHTS of this Release (2 changes)
-- added `Tabs oder Seiten ausblenden` ([#1249](https://github.com/Zefau/ioBroker.jarvis/issues/1249))
-- added `ButtonAction with PIN support` (`pro`, [#84](https://github.com/Zefau/ioBroker.jarvis/issues/84))
 
 ### v3.1.6 (2023-05-22)
 
