@@ -23,6 +23,11 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.28 (2026-12-09)
+
+#### Features added (1 changes)
+- added `Direkter Sprung von den Widget-Optionen / Module-Konfiguration in das zugehörige Gerät bzw. Geräte-DP` ([#2561](https://github.com/Zefau/ioBroker.jarvis/issues/2561))
+
 ### v4.0.0-alpha.27 (2026-12-09)
 No changelog available for this release.
 
@@ -39,15 +44,6 @@ No changelog available for this release.
 
 #### Features added (1 changes)
 - added `add option to secure page / tab via PIN or password` (`pro`, [#965](https://github.com/Zefau/ioBroker.jarvis/issues/965))
-
-### v4.0.0-alpha.23 (2026-12-08)
-
-#### Features added (5 changes)
-- added `[v3.2.0-rc.5] App Umschalten zwischen den Instanzen?` ([#2821](https://github.com/Zefau/ioBroker.jarvis/issues/2821))
-- added `TAB Namen in der Anzeige immer UPPERCASE` ([#2269](https://github.com/Zefau/ioBroker.jarvis/issues/2269))
-- added `Introduce Themes` (`pro`, [#1542](https://github.com/Zefau/ioBroker.jarvis/issues/1542))
-- added `Alternativer Wetteranbieter` (`Module Weather`, [#1137](https://github.com/Zefau/ioBroker.jarvis/issues/1137))
-- added `Add functionality to maintain (custom) functions / eigene Gewerke hinzufügen` (`pro`, [#188](https://github.com/Zefau/ioBroker.jarvis/issues/188))
 
 ### v3.1.6 (2023-05-22)
 
