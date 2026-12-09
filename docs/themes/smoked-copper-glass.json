@@ -1,0 +1,10 @@
+{
+  "id": "smoked-copper-glass",
+  "name": "Smoked Copper Glass",
+  "primary": "#b65c36",
+  "secondary": "#8b9ba5",
+  "accent": "#d3c3ab",
+  "darkMode": "on",
+  "styles": "\n.body--dark {\n\t--jarvis-background: #181717;\n\t--jarvis-surface: rgba(37, 34, 33, .9);\n\t--jarvis-border: rgba(211, 132, 83, .35);\n\t--jarvis-highlight: rgba(211, 132, 83, .16);\n\t--jarvis-shadow: 0 12px 32px rgba(0, 0, 0, .24);\n\t--jarvis-nav-surface: #211e1d;\n\t--jarvis-nav-text: #f3eae4;\n\t--jarvis-nav-muted: #cbbdb5;\n\t--jarvis-nav-selected: #493328;\n}\n\n.body--dark .q-layout {\n\tbackground: radial-gradient(ellipse at 70% 0%, #49362e 0%, #211e1d 40%, #181717 100%);\n}\n\n.body--dark .paper,\n.body--dark .jarvis-widget-container.tile {\n\tbackground: var(--jarvis-surface);\n\tborder: 1px solid var(--jarvis-border);\n\tborder-radius: 8px;\n\tbox-shadow: var(--jarvis-shadow);\n\t-webkit-backdrop-filter: blur(12px);\n\tbackdrop-filter: blur(12px);\n}\n\n.body--dark .jarvis-widget {\n\tbackground: transparent;\n\tborder-radius: inherit;\n}\n\n.body--dark .jarvis-widget-header .text-h6::before {\n\tcontent: '';\n\tdisplay: block;\n\twidth: 28px;\n\theight: 2px;\n\tmargin-bottom: 6px;\n\tbackground: #d38453;\n}\n\n.body--dark .jarvis-widget-header .text-h6 {\n\tcolor: #f5ebe5;\n}\n\n.body--dark .jarvis-widget-icon {\n\tbackground: rgba(211, 132, 83, .17);\n\tcolor: #edac83;\n}\n\n.body--dark .jarvis-widget .q-separator {\n\tbackground: rgba(211, 181, 163, .19);\n}\n\n.body--dark .icon-wind-direction:not(.wind-icon--dark) {\n\tcolor: #d3c3ab;\n}\n\n.body--dark a:not(.q-tab),\n.body--dark a:not(.q-tab):visited {\n\tcolor: #edac83;\n}\n\n.body--dark .text-primary {\n\tcolor: #edac83 !important;\n}\n\n.body--dark .jarvis-sidebar-container,\n.body--dark .jarvis-tabs-container {\n\tborder-color: var(--jarvis-border);\n}\n",
+  "stylesEnabled": true
+}

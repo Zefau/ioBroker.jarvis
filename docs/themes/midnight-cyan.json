@@ -1,0 +1,10 @@
+{
+  "id": "midnight-cyan",
+  "name": "Midnight Cyan",
+  "primary": "#00c5e8",
+  "secondary": "#8abfe0",
+  "accent": "#f4b24e",
+  "darkMode": "on",
+  "styles": ".body--dark {\n\t--jarvis-background: #03172b;\n\t--jarvis-surface: #06233c;\n\t--jarvis-border: #075278;\n\t--jarvis-highlight: rgba(0, 197, 232, .13);\n\t--jarvis-shadow: 0 8px 20px rgba(0, 9, 20, .2);\n\t--jarvis-nav-surface: #041a30;\n\t--jarvis-nav-text: #d7edfa;\n\t--jarvis-nav-muted: #9dc5de;\n\t--jarvis-nav-selected: #063554;\n}\n\n.body--dark .q-layout {\n\tbackground: linear-gradient(135deg, #04192e, #05243d);\n}\n\n.body--dark .q-header,\n.body--dark .q-footer,\n.body--dark .jarvis-sidebar-container,\n.body--dark .jarvis-tabs-container {\n\tbackground: var(--jarvis-nav-surface);\n\tborder-color: var(--jarvis-border);\n}\n\n.body--dark .paper,\n.body--dark .jarvis-widget-container.tile {\n\tbackground: var(--jarvis-surface);\n\tborder: 1px solid var(--jarvis-border);\n\tborder-radius: 6px;\n\tbox-shadow: var(--jarvis-shadow);\n}\n\n.body--dark .jarvis-widget {\n\tbackground: transparent;\n\tborder-radius: inherit;\n}\n\n.body--dark .jarvis-widget-header .text-h6 {\n\tcolor: #d7edfa;\n}\n\n.body--dark .jarvis-widget-icon {\n\tbackground: rgba(0, 197, 232, .1);\n\tcolor: #00c5e8;\n}\n\n.body--dark .jarvis-widget-header + .q-separator {\n\tbackground: linear-gradient(to right, #00c5e8 0 28px, #075278 28px);\n\theight: 1px;\n}\n\n.body--dark .jarvis-widget .q-item + .q-item {\n\tborder-top: 1px solid rgba(95, 169, 205, .14);\n}\n\n.body--dark a:not(.q-tab),\n.body--dark a:not(.q-tab):visited {\n\tcolor: #65daf0;\n}\n\n.body--dark ::selection {\n\tbackground: #087da1;\n\tcolor: #fff;\n}\n",
+  "stylesEnabled": true
+}
