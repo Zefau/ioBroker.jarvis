@@ -23,6 +23,9 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.27 (2026-12-09)
+No changelog available for this release.
+
 ### v4.0.0-alpha.26 (2026-12-09)
 No changelog available for this release.
 
@@ -45,25 +48,6 @@ No changelog available for this release.
 - added `Introduce Themes` (`pro`, [#1542](https://github.com/Zefau/ioBroker.jarvis/issues/1542))
 - added `Alternativer Wetteranbieter` (`Module Weather`, [#1137](https://github.com/Zefau/ioBroker.jarvis/issues/1137))
 - added `Add functionality to maintain (custom) functions / eigene Gewerke hinzufügen` (`pro`, [#188](https://github.com/Zefau/ioBroker.jarvis/issues/188))
-
-### v4.0.0-alpha.22 (2026-12-08)
-
-#### Features added (15 changes)
-- added `Send Android device data to ioBroker` ([#2994](https://github.com/Zefau/ioBroker.jarvis/issues/2994))
-- added `Onboarding Tour for Configuration` ([#2993](https://github.com/Zefau/ioBroker.jarvis/issues/2993))
-- added `Update "Weather" module/widget` (`Module Weather`, [#2968](https://github.com/Zefau/ioBroker.jarvis/issues/2968))
-- added `Abschaltung API Wetter.com` (`Module Weather`, [#2962](https://github.com/Zefau/ioBroker.jarvis/issues/2962))
-- added `NPM is revoking classic tokens - Migration to Trusted Publishing recommended until early November 2025` ([#2939](https://github.com/Zefau/ioBroker.jarvis/issues/2939))
-- added `Benachrichtigungen: Button zum Löschen aller Benachrichtungen` (`System: Notifications`, [#2499](https://github.com/Zefau/ioBroker.jarvis/issues/2499))
-- added `Battery-Level ermitteln` (`App Android :robot:`, [#2151](https://github.com/Zefau/ioBroker.jarvis/issues/2151))
-- added `Notification löschen  / Popup schließen durch Aktion` (`pro`, `System: Notifications`, [#2107](https://github.com/Zefau/ioBroker.jarvis/issues/2107))
-- added `Notifications: Add button / option to clean up all notifications (within a time range)` (`System: Notifications`, [#1717](https://github.com/Zefau/ioBroker.jarvis/issues/1717))
-- added `Notifications deaktivieren` (`System: Notifications`, [#1529](https://github.com/Zefau/ioBroker.jarvis/issues/1529))
-- added `Notification` (`pro`, `System: Notifications`, [#1167](https://github.com/Zefau/ioBroker.jarvis/issues/1167))
-- added `Integrate CircleSlider` ([#860](https://github.com/Zefau/ioBroker.jarvis/issues/860))
-- added `Notification new option for tone (info,alarm,mp3 with timeperiod)` (`pro`, `System: Notifications`, [#707](https://github.com/Zefau/ioBroker.jarvis/issues/707))
-- added `Notification improvements` (`pro`, `System: Notifications`, [#639](https://github.com/Zefau/ioBroker.jarvis/issues/639))
-- added `Modul - Thermostat` ([#402](https://github.com/Zefau/ioBroker.jarvis/issues/402))
 
 ### v3.1.6 (2023-05-22)
 
