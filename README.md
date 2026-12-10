@@ -23,6 +23,9 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.32 (2026-12-10)
+No changelog available for this release.
+
 ### v4.0.0-alpha.31 (2026-12-10)
 
 #### Features added (4 changes)
@@ -50,9 +53,6 @@ jarvis - just another remarkable vis
 
 #### Features added (1 changes)
 - added `Direkter Sprung von den Widget-Optionen / Module-Konfiguration in das zugehörige Gerät bzw. Geräte-DP` ([#2561](https://github.com/Zefau/ioBroker.jarvis/issues/2561))
-
-### v4.0.0-alpha.27 (2026-12-09)
-No changelog available for this release.
 
 ### v3.1.6 (2023-05-22)
 
