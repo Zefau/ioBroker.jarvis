@@ -27,7 +27,7 @@
 	},
 	"description": "jarvis - just another remarkable vis",
 	"devDependencies": {
-		"@eslint/js": "^9.39.4",
+		"@eslint/js": "^10.0.1",
 		"@iobroker/testing": "^6.3.4",
 		"@tsconfig/node24": "^24.0.6",
 		"@types/node": ">=24",
