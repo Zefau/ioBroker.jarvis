@@ -1,7 +1,7 @@
 {
 	"common": {
 		"name": "jarvis",
-		"version": "4.0.0-alpha.30",
+		"version": "4.0.0-alpha.31",
 		"titleLang": {
 			"en": "jarvis - just another remarkable vis",
 			"uk": "jarvis - just another remarkable vis",
@@ -59,7 +59,7 @@
 		},
 		"tier": 3,
 		"adminUI": {
-			"config": "html"
+			"config": "json"
 		},
 		"licenseInformation": {
 			"type": "limited",
@@ -130,7 +130,7 @@
 		],
 		"globalDependencies": [
 			{
-				"admin": ">=7.6.17"
+				"admin": ">=7.6.20"
 			}
 		],
 		"dependencies": [
@@ -147,7 +147,10 @@
 			}
 		]
 	},
-	"native": {},
+	"native": {
+		"authenticationSessionDuration": 90,
+		"authenticationConfigurationSessionDuration": 30
+	},
 	"objects": [],
 	"instanceObjects": [
 		{

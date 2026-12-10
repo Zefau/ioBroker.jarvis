@@ -70,6 +70,8 @@ jobs:
 
    steps:
      - uses: ioBroker/testing-action-deploy@v1
+       env:
+         npm_config_tag: ${{ (contains(github.ref, '-alpha') || contains(github.ref, '-beta') || contains(github.ref, '-rc')) && 'next' || 'latest' }}
        with:
          node-version: '24.x'
          # Uncomment the following line if your adapter cannot be installed using 'npm ci'

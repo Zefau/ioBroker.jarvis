@@ -1,0 +1,203 @@
+{
+  "i18n": true,
+  "type": "panel",
+  "items": {
+    "socketPort": {
+      "type": "number",
+      "label": "port",
+      "min": 1,
+      "max": 65535,
+      "xs": 12,
+      "sm": 6
+    },
+    "_secureHeading": {
+      "type": "header",
+      "text": "secureConnection",
+      "size": 2
+    },
+    "socketSecure": {
+      "type": "checkbox",
+      "label": "useSecureConnection",
+      "xs": 12
+    },
+    "webProtocol": {
+      "type": "text",
+      "hidden": true,
+      "onChange": {
+        "alsoDependsOn": ["socketSecure"],
+        "calculateFunc": "data.socketSecure ? 'https' : 'http'",
+        "ignoreOwnChanges": true
+      }
+    },
+    "certPublic": {
+      "type": "certificate",
+      "certType": "public",
+      "label": "certPublic",
+      "hidden": "!data.socketSecure",
+      "xs": 12,
+      "sm": 4
+    },
+    "certPrivate": {
+      "type": "certificate",
+      "certType": "private",
+      "label": "certPrivate",
+      "hidden": "!data.socketSecure",
+      "xs": 12,
+      "sm": 4
+    },
+    "certChained": {
+      "type": "certificate",
+      "certType": "chained",
+      "label": "certChained",
+      "hidden": "!data.socketSecure",
+      "xs": 12,
+      "sm": 4
+    },
+    "_insecureWarning": {
+      "type": "staticText",
+      "label": {
+        "en": "Without a secure connection, passwords and session tokens can be intercepted. Use TLS or a trusted encrypted proxy.",
+        "de": "Ohne sichere Verbindung können Passwörter und Sitzungstoken abgefangen werden. Verwende TLS oder einen vertrauenswürdigen verschlüsselten Proxy.",
+        "es": "Sin una conexión segura, se pueden interceptar contraseñas y tokens de sesión. Usa TLS o un proxy cifrado de confianza.",
+        "fr": "Sans connexion sécurisée, les mots de passe et les jetons de session peuvent être interceptés. Utilisez TLS ou un proxy chiffré de confiance.",
+        "it": "Senza una connessione sicura, password e token di sessione possono essere intercettati. Usa TLS o un proxy cifrato attendibile.",
+        "nl": "Zonder beveiligde verbinding kunnen wachtwoorden en sessietokens worden onderschept. Gebruik TLS of een vertrouwde versleutelde proxy.",
+        "pl": "Bez bezpiecznego połączenia hasła i tokeny sesji mogą zostać przechwycone. Użyj TLS lub zaufanego szyfrowanego serwera proxy.",
+        "pt": "Sem uma conexão segura, senhas e tokens de sessão podem ser interceptados. Use TLS ou um proxy criptografado confiável.",
+        "ru": "Без защищённого соединения пароли и токены сеанса могут быть перехвачены. Используйте TLS или доверенный шифрующий прокси.",
+        "uk": "Без захищеного з'єднання паролі та токени сеансу можуть бути перехоплені. Використовуйте TLS або довірений зашифрований проксі.",
+        "zh-cn": "未使用安全连接时，密码和会话令牌可能被截获。请使用 TLS 或可信的加密代理。"
+      },
+      "hidden": "data.socketSecure || ((!data.authentication || data.authentication === 'none') && (!data.authenticationConfiguration || data.authenticationConfiguration === 'none'))",
+      "xs": 12
+    },
+    "_pageHeading": {
+      "type": "header",
+      "text": {
+        "en": "Page authentication",
+        "de": "Authentifizierung für die Seite",
+        "es": "Autenticación de la página",
+        "fr": "Authentification de la page",
+        "it": "Autenticazione della pagina",
+        "nl": "Authenticatie voor de pagina",
+        "pl": "Uwierzytelnianie strony",
+        "pt": "Autenticação da página",
+        "ru": "Аутентификация страницы",
+        "uk": "Автентифікація сторінки",
+        "zh-cn": "页面身份验证"
+      },
+      "size": 2
+    },
+    "authentication": {
+      "type": "select",
+      "label": "authentication",
+      "options": [
+        { "label": "authenticationOptionNone", "value": "none" },
+        { "label": "authenticationOptionPassword", "value": "password" },
+        { "label": "authenticationOptionGroup", "value": "group" }
+      ],
+      "xs": 12,
+      "sm": 5
+    },
+    "authenticationPassword": {
+      "type": "password",
+      "label": "authenticationOptionPassword",
+      "hidden": "data.authentication !== 'password'",
+      "xs": 12,
+      "sm": 4,
+      "md": 5
+    },
+    "authenticationGroup": {
+      "type": "selectSendTo",
+      "label": "authenticationOptionGroup",
+      "command": "get-authentication-groups",
+      "multiple": true,
+      "noTranslation": true,
+      "hidden": "data.authentication !== 'group'",
+      "xs": 12,
+      "sm": 4,
+      "md": 5
+    },
+    "authenticationSessionDuration": {
+      "type": "number",
+      "label": {
+        "en": "Session (days)",
+        "de": "Sitzung (Tage)",
+        "es": "Sesión (días)",
+        "fr": "Session (jours)",
+        "it": "Sessione (giorni)",
+        "nl": "Sessie (dagen)",
+        "pl": "Sesja (dni)",
+        "pt": "Sessão (dias)",
+        "ru": "Сеанс (дни)",
+        "uk": "Сеанс (дні)",
+        "zh-cn": "会话（天）"
+      },
+      "default": 90,
+      "min": 1,
+      "max": 365,
+      "hidden": "!data.authentication || data.authentication === 'none'",
+      "xs": 12,
+      "sm": 3,
+      "md": 2
+    },
+    "_configurationHeading": {
+      "type": "header",
+      "text": "authenticationConfiguration",
+      "size": 2
+    },
+    "authenticationConfiguration": {
+      "type": "select",
+      "label": "authenticationConfiguration",
+      "options": [
+        { "label": "authenticationOptionNone", "value": "none" },
+        { "label": "authenticationOptionPassword", "value": "password" },
+        { "label": "authenticationOptionGroup", "value": "group" }
+      ],
+      "xs": 12,
+      "sm": 5
+    },
+    "authenticationConfigurationPassword": {
+      "type": "password",
+      "label": "authenticationOptionPassword",
+      "hidden": "data.authenticationConfiguration !== 'password'",
+      "xs": 12,
+      "sm": 4,
+      "md": 5
+    },
+    "authenticationConfigurationGroup": {
+      "type": "selectSendTo",
+      "label": "authenticationOptionGroup",
+      "command": "get-authentication-groups",
+      "multiple": true,
+      "noTranslation": true,
+      "hidden": "data.authenticationConfiguration !== 'group'",
+      "xs": 12,
+      "sm": 4,
+      "md": 5
+    },
+    "authenticationConfigurationSessionDuration": {
+      "type": "number",
+      "label": {
+        "en": "Session (days)",
+        "de": "Sitzung (Tage)",
+        "es": "Sesión (días)",
+        "fr": "Session (jours)",
+        "it": "Sessione (giorni)",
+        "nl": "Sessie (dagen)",
+        "pl": "Sesja (dni)",
+        "pt": "Sessão (dias)",
+        "ru": "Сеанс (дни)",
+        "uk": "Сеанс (дні)",
+        "zh-cn": "会话（天）"
+      },
+      "default": 30,
+      "min": 1,
+      "max": 365,
+      "hidden": "!data.authenticationConfiguration || data.authenticationConfiguration === 'none'",
+      "xs": 12,
+      "sm": 3,
+      "md": 2
+    }
+  }
+}

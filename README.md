@@ -23,6 +23,14 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.31 (2026-12-10)
+
+#### Features added (4 changes)
+- added `Passwort Authentifizierung kann nicht aktiviert werden ohne SSL` (`System: Login`, [#2850](https://github.com/Zefau/ioBroker.jarvis/issues/2850))
+- added `Parameter "notEqual" im json` (`pro`, `binding :link:`, [#2249](https://github.com/Zefau/ioBroker.jarvis/issues/2249))
+- added `Update documentation` (`documentation :blue_book:`, [#504](https://github.com/Zefau/ioBroker.jarvis/issues/504))
+- added `Update documentation` (`documentation :blue_book:`, [#261](https://github.com/Zefau/ioBroker.jarvis/issues/261))
+
 ### v4.0.0-alpha.30 (2026-12-09)
 
 #### Features added (3 changes)
@@ -44,9 +52,6 @@ jarvis - just another remarkable vis
 - added `Direkter Sprung von den Widget-Optionen / Module-Konfiguration in das zugehörige Gerät bzw. Geräte-DP` ([#2561](https://github.com/Zefau/ioBroker.jarvis/issues/2561))
 
 ### v4.0.0-alpha.27 (2026-12-09)
-No changelog available for this release.
-
-### v4.0.0-alpha.26 (2026-12-09)
 No changelog available for this release.
 
 ### v3.1.6 (2023-05-22)
