@@ -10,8 +10,9 @@ jarvis - just another remarkable vis
 [![Commits since last release](https://img.shields.io/github/commits-since/Zefau/ioBroker.jarvis/latest.svg)](https://github.com/Zefau/ioBroker.jarvis/releases/latest)
 [![Test and Release](https://github.com/Zefau/ioBroker.jarvis/actions/workflows/test-and-release.yml/badge.svg)](https://github.com/Zefau/ioBroker.jarvis/actions/workflows/test-and-release.yml)
 
-[![open feature requests](https://img.shields.io/github/issues-search/Zefau/ioBroker.jarvis?query=is%3Aissue%20type%3AFeature&label=open%20feature%20requests&color=purple)](https://github.com/Zefau/ioBroker.jarvis/issues?q=is%3Aissue+type%3AFeature)
-[![open bugs](https://img.shields.io/github/issues-search/Zefau/ioBroker.jarvis?query=is%3Aissue%20type%3ABug&label=open%20bugs&color=red)](https://github.com/Zefau/ioBroker.jarvis/issues?q=is%3Aissue+type%3ABug)
+[![open feature requests](https://img.shields.io/github/issues-search/Zefau/ioBroker.jarvis?query=is%3Aissue%20is%3Aopen%20type%3AFeature&label=open%20feature%20requests&color=purple)](https://github.com/Zefau/ioBroker.jarvis/issues?q=is%3Aissue+is%3Aopen+type%3AFeature)
+[![open bugs](https://img.shields.io/github/issues-search/Zefau/ioBroker.jarvis?query=is%3Aissue%20is%3Aopen%20type%3ABug&label=open%20bugs&color=red)](https://github.com/Zefau/ioBroker.jarvis/issues?q=is%3Aissue+is%3Aopen+type%3ABug)
+[![v4](https://img.shields.io/github/issues-search/Zefau/ioBroker.jarvis?query=is%3Aissue%20label%3A%22v4.0%22%20is%3Aopen&label=v4&color=1D76DB)](https://github.com/Zefau/ioBroker.jarvis/issues?q=is%3Aissue+label%3A%22v4.0%22+is%3Aopen)
 
 
 ## Guide / Installation / Help
@@ -22,6 +23,20 @@ jarvis - just another remarkable vis
 
 
 ## Changelog
+
+### v4.0.0-alpha.33 (2026-12-11)
+
+#### HIGHLIGHTS of this Release (2 changes)
+- added `Auto-Import / synchronize newly created devices from iobroker to jarvis` (`System: Device Management`, [#3002](https://github.com/Zefau/ioBroker.jarvis/issues/3002))
+- added `Rethink and refactor Device Management` (`usability`, `System: Device Management`, [#2998](https://github.com/Zefau/ioBroker.jarvis/issues/2998))
+
+#### Features added (6 changes)
+- added `Feature: Layout Filterung der Geräte -> zusätzliche Anzeige von Flur / Raum / Tags` (`System: Device Management`, [#2907](https://github.com/Zefau/ioBroker.jarvis/issues/2907))
+- added `Feature: Importer einheitlich auf UUID setzen` (`AdapterImport`, `System: Device Management`, [#2906](https://github.com/Zefau/ioBroker.jarvis/issues/2906))
+- added `Import von neuen Geräten` (`AdapterImport`, [#1873](https://github.com/Zefau/ioBroker.jarvis/issues/1873))
+- added `Neues kopiertes Gerät erkenntlich machen` (`System: Device Management`, [#1468](https://github.com/Zefau/ioBroker.jarvis/issues/1468))
+- added `DeviceConfiguration: Merge different devices into one` (`System: Device Management`, [#502](https://github.com/Zefau/ioBroker.jarvis/issues/502))
+- added `Mark discarded devices in device list` (`AdapterImport`, `System: Device Management`, [#329](https://github.com/Zefau/ioBroker.jarvis/issues/329))
 
 ### v4.0.0-alpha.32 (2026-12-10)
 No changelog available for this release.
@@ -48,11 +63,6 @@ No changelog available for this release.
 
 #### Features added (1 changes)
 - added `v3: InputAction Option Secure Input` (`Component: InputAction`, [#1136](https://github.com/Zefau/ioBroker.jarvis/issues/1136))
-
-### v4.0.0-alpha.28 (2026-12-09)
-
-#### Features added (1 changes)
-- added `Direkter Sprung von den Widget-Optionen / Module-Konfiguration in das zugehörige Gerät bzw. Geräte-DP` ([#2561](https://github.com/Zefau/ioBroker.jarvis/issues/2561))
 
 ### v3.1.6 (2023-05-22)
 

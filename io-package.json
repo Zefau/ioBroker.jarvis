@@ -1,7 +1,7 @@
 {
 	"common": {
 		"name": "jarvis",
-		"version": "4.0.0-alpha.32",
+		"version": "4.0.0-alpha.33",
 		"titleLang": {
 			"en": "jarvis - just another remarkable vis",
 			"uk": "jarvis - just another remarkable vis",
@@ -69,6 +69,7 @@
 		"platform": "Javascript/Node.js",
 		"logTransporter": true,
 		"mode": "daemon",
+		"declareUsedResources": true,
 		"connectionType": "local",
 		"dataSource": "push",
 		"icon": "jarvis.png",

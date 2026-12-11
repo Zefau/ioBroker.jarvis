@@ -1,0 +1,1 @@
+import{_ as a,o as t,c as o,ae as r}from"./chunks/framework.CvDmm0mt.js";const g=JSON.parse('{"title":"Beginners guide","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),i={name:"index.md"};function s(n,e,d,l,u,h){return t(),o("div",null,[...e[0]||(e[0]=[r("",8)])])}const f=a(i,[["render",s]]);export{g as __pageData,f as default};
