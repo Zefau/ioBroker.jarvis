@@ -24,6 +24,9 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.35 (2026-12-12)
+No changelog available for this release.
+
 ### v4.0.0-alpha.34 (2026-12-12)
 No changelog available for this release.
 
@@ -51,13 +54,6 @@ No changelog available for this release.
 - added `Parameter "notEqual" im json` (`pro`, `binding :link:`, [#2249](https://github.com/Zefau/ioBroker.jarvis/issues/2249))
 - added `Update documentation` (`documentation :blue_book:`, [#504](https://github.com/Zefau/ioBroker.jarvis/issues/504))
 - added `Update documentation` (`documentation :blue_book:`, [#261](https://github.com/Zefau/ioBroker.jarvis/issues/261))
-
-### v4.0.0-alpha.30 (2026-12-09)
-
-#### Features added (3 changes)
-- added `Datenpunkt Stil basierend auf Ack flag` (`pro`, `binding :link:`, [#2860](https://github.com/Zefau/ioBroker.jarvis/issues/2860))
-- added `Binding für CustomTextBody einführen` (`pro`, `binding :link:`, `Component: CustomTextBody`, [#2564](https://github.com/Zefau/ioBroker.jarvis/issues/2564))
-- added `Text als Body Datenpunkt darstellen` (`binding :link:`, `Component: CustomTextBody`, [#1078](https://github.com/Zefau/ioBroker.jarvis/issues/1078))
 
 ### v3.1.6 (2023-05-22)
 

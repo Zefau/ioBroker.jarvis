@@ -76,7 +76,7 @@
 	"license": "CC-BY-NC-ND-4.0",
 	"main": "jarvis.min.js",
 	"name": "iobroker.jarvis",
-	"version": "4.0.0-alpha.34",
+	"version": "4.0.0-alpha.35",
 	"overrides": {
 		"mocha": {
 			"glob": "^14.0.7",
