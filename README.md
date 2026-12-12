@@ -24,6 +24,25 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.36 (2026-12-12)
+
+#### Features added (15 changes)
+- added `Modul MediaControl mir Adapter "frontier_silicon"` (`Module: MediaControl`, [#2922](https://github.com/Zefau/ioBroker.jarvis/issues/2922))
+- added `Geräteimport aus Adapter "openknx" ermöglichen` (`AdapterImport`, [#1793](https://github.com/Zefau/ioBroker.jarvis/issues/1793))
+- added `FritzDect Geräte importieren` (`AdapterImport`, [#1668](https://github.com/Zefau/ioBroker.jarvis/issues/1668))
+- added `Unterstützung des Ikea Tradfri Adapters für den automatischen Geräte Import` (`AdapterImport`, [#1577](https://github.com/Zefau/ioBroker.jarvis/issues/1577))
+- added `Adapter fb-checkpresence Import devices` (`AdapterImport`, [#1414](https://github.com/Zefau/ioBroker.jarvis/issues/1414))
+- added `Integration of ioBroker.squeezeboxrpc in MediaControl module` (`Module: MediaControl`, [#1134](https://github.com/Zefau/ioBroker.jarvis/issues/1134))
+- added `Tahoma` (`AdapterImport`, [#740](https://github.com/Zefau/ioBroker.jarvis/issues/740))
+- added `Integration of ioBroker.kodi in MediaControl module` (`Module: MediaControl`, [#653](https://github.com/Zefau/ioBroker.jarvis/issues/653))
+- added `Integration of ioBroker.bosesoundtouch in MediaControl module` (`Module: MediaControl`, [#619](https://github.com/Zefau/ioBroker.jarvis/issues/619))
+- added `Integration of ioBroker.sonos in MediaControl module #617` (`Module: MediaControl`, [#618](https://github.com/Zefau/ioBroker.jarvis/issues/618))
+- added `Integration of ioBroker.musiccast in MediaControl module` (`Module: MediaControl`, [#617](https://github.com/Zefau/ioBroker.jarvis/issues/617))
+- added `Import / adapt devices and layout from ioBroker.meross` (`AdapterImport`, [#582](https://github.com/Zefau/ioBroker.jarvis/issues/582))
+- added `Integration of ioBroker.yamaha in MediaControl module` (`Module: MediaControl`, [#499](https://github.com/Zefau/ioBroker.jarvis/issues/499))
+- added `Support import of devices from ioBroker.fronius.0` (`AdapterImport`, [#481](https://github.com/Zefau/ioBroker.jarvis/issues/481))
+- added `Support import of devices from ioBroker.viessmann` (`AdapterImport`, [#396](https://github.com/Zefau/ioBroker.jarvis/issues/396))
+
 ### v4.0.0-alpha.35 (2026-12-12)
 No changelog available for this release.
 
@@ -46,14 +65,6 @@ No changelog available for this release.
 
 ### v4.0.0-alpha.32 (2026-12-10)
 No changelog available for this release.
-
-### v4.0.0-alpha.31 (2026-12-10)
-
-#### Features added (4 changes)
-- added `Passwort Authentifizierung kann nicht aktiviert werden ohne SSL` (`System: Login`, [#2850](https://github.com/Zefau/ioBroker.jarvis/issues/2850))
-- added `Parameter "notEqual" im json` (`pro`, `binding :link:`, [#2249](https://github.com/Zefau/ioBroker.jarvis/issues/2249))
-- added `Update documentation` (`documentation :blue_book:`, [#504](https://github.com/Zefau/ioBroker.jarvis/issues/504))
-- added `Update documentation` (`documentation :blue_book:`, [#261](https://github.com/Zefau/ioBroker.jarvis/issues/261))
 
 ### v3.1.6 (2023-05-22)
 
