@@ -1,0 +1,1 @@
+import{_ as a,o as r,c as i,ae as s}from"./chunks/framework.CvDmm0mt.js";const h=JSON.parse('{"title":"jarvis","description":"","frontmatter":{},"headers":[],"relativePath":"es/index.md","filePath":"es/index.md"}'),o={name:"es/index.md"};function n(t,e,c,l,d,u){return r(),i("div",null,[...e[0]||(e[0]=[s("",5)])])}const _=a(o,[["render",n]]);export{h as __pageData,_ as default};

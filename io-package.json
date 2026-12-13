@@ -1,7 +1,7 @@
 {
 	"common": {
 		"name": "jarvis",
-		"version": "4.0.0-alpha.36",
+		"version": "4.0.0-alpha.37",
 		"titleLang": {
 			"en": "jarvis - just another remarkable vis",
 			"uk": "jarvis - just another remarkable vis",
@@ -304,7 +304,7 @@
 				"type": "string",
 				"read": true,
 				"write": true,
-				"def": "{\"version\":3.2,\"signature\":7813676603462119,\"scripts\":{}}"
+				"def": "{\"version\":3.2,\"signature\":7813676603462119,\"scripts\":\"\"}"
 			}
 		},
 		{
