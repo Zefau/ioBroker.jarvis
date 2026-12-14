@@ -28,6 +28,16 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.39 (2026-12-14)
+
+#### HIGHLIGHTS of this Release (1 changes)
+- added `PWA Installieren geht nicht unter Android` (`App: Android :robot:`, [#2876](https://github.com/Zefau/ioBroker.jarvis/issues/2876))
+
+#### Features added (3 changes)
+- added `Option in den Einstellungen -> eigenen Cache löschen` ([#2696](https://github.com/Zefau/ioBroker.jarvis/issues/2696))
+- added `Geräteeinstellungen im Auswahldialog den Wert des Datenpunktes anzeigen` ([#2272](https://github.com/Zefau/ioBroker.jarvis/issues/2272))
+- added `Standard DPs Möglichkeit JSON zu kopieren` ([#2241](https://github.com/Zefau/ioBroker.jarvis/issues/2241))
+
 ### v4.0.0-alpha.38 (2026-12-14)
 No changelog available for this release.
 
@@ -61,9 +71,6 @@ No changelog available for this release.
 - added `Support import of devices from ioBroker.viessmann` (`AdapterImport`, [#396](https://github.com/Zefau/ioBroker.jarvis/issues/396))
 
 ### v4.0.0-alpha.35 (2026-12-12)
-No changelog available for this release.
-
-### v4.0.0-alpha.34 (2026-12-12)
 No changelog available for this release.
 
 ### v3.1.6 (2023-05-22)
