@@ -28,6 +28,9 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.40 (2026-12-14)
+No changelog available for this release.
+
 ### v4.0.0-alpha.39 (2026-12-14)
 
 #### HIGHLIGHTS of this Release (1 changes)
@@ -69,9 +72,6 @@ No changelog available for this release.
 - added `Integration of ioBroker.yamaha in MediaControl module` (`Module: MediaControl`, [#499](https://github.com/Zefau/ioBroker.jarvis/issues/499))
 - added `Support import of devices from ioBroker.fronius.0` (`AdapterImport`, [#481](https://github.com/Zefau/ioBroker.jarvis/issues/481))
 - added `Support import of devices from ioBroker.viessmann` (`AdapterImport`, [#396](https://github.com/Zefau/ioBroker.jarvis/issues/396))
-
-### v4.0.0-alpha.35 (2026-12-12)
-No changelog available for this release.
 
 ### v3.1.6 (2023-05-22)
 
