@@ -28,6 +28,11 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.41 (2026-12-16)
+
+#### Features added (1 changes)
+- added `Import von Homematic Devices` (`AdapterImport`, [#2730](https://github.com/Zefau/ioBroker.jarvis/issues/2730))
+
 ### v4.0.0-alpha.40 (2026-12-14)
 No changelog available for this release.
 
@@ -53,25 +58,6 @@ No changelog available for this release.
 - added `Improve Configuration Screens` (`System: Configuration`, [#1171](https://github.com/Zefau/ioBroker.jarvis/issues/1171))
 - added `add button to (un)collapse object tree in StateExplorer` ([#601](https://github.com/Zefau/ioBroker.jarvis/issues/601))
 - added `add possibility to delete all devices of a certain manufacturer` ([#338](https://github.com/Zefau/ioBroker.jarvis/issues/338))
-
-### v4.0.0-alpha.36 (2026-12-12)
-
-#### Features added (15 changes)
-- added `Modul MediaControl mir Adapter "frontier_silicon"` (`Module: MediaControl`, [#2922](https://github.com/Zefau/ioBroker.jarvis/issues/2922))
-- added `Geräteimport aus Adapter "openknx" ermöglichen` (`AdapterImport`, [#1793](https://github.com/Zefau/ioBroker.jarvis/issues/1793))
-- added `FritzDect Geräte importieren` (`AdapterImport`, [#1668](https://github.com/Zefau/ioBroker.jarvis/issues/1668))
-- added `Unterstützung des Ikea Tradfri Adapters für den automatischen Geräte Import` (`AdapterImport`, [#1577](https://github.com/Zefau/ioBroker.jarvis/issues/1577))
-- added `Adapter fb-checkpresence Import devices` (`AdapterImport`, [#1414](https://github.com/Zefau/ioBroker.jarvis/issues/1414))
-- added `Integration of ioBroker.squeezeboxrpc in MediaControl module` (`Module: MediaControl`, [#1134](https://github.com/Zefau/ioBroker.jarvis/issues/1134))
-- added `Tahoma` (`AdapterImport`, [#740](https://github.com/Zefau/ioBroker.jarvis/issues/740))
-- added `Integration of ioBroker.kodi in MediaControl module` (`Module: MediaControl`, [#653](https://github.com/Zefau/ioBroker.jarvis/issues/653))
-- added `Integration of ioBroker.bosesoundtouch in MediaControl module` (`Module: MediaControl`, [#619](https://github.com/Zefau/ioBroker.jarvis/issues/619))
-- added `Integration of ioBroker.sonos in MediaControl module #617` (`Module: MediaControl`, [#618](https://github.com/Zefau/ioBroker.jarvis/issues/618))
-- added `Integration of ioBroker.musiccast in MediaControl module` (`Module: MediaControl`, [#617](https://github.com/Zefau/ioBroker.jarvis/issues/617))
-- added `Import / adapt devices and layout from ioBroker.meross` (`AdapterImport`, [#582](https://github.com/Zefau/ioBroker.jarvis/issues/582))
-- added `Integration of ioBroker.yamaha in MediaControl module` (`Module: MediaControl`, [#499](https://github.com/Zefau/ioBroker.jarvis/issues/499))
-- added `Support import of devices from ioBroker.fronius.0` (`AdapterImport`, [#481](https://github.com/Zefau/ioBroker.jarvis/issues/481))
-- added `Support import of devices from ioBroker.viessmann` (`AdapterImport`, [#396](https://github.com/Zefau/ioBroker.jarvis/issues/396))
 
 ### v3.1.6 (2023-05-22)
 

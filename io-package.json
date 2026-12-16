@@ -1,7 +1,7 @@
 {
 	"common": {
 		"name": "jarvis",
-		"version": "4.0.0-alpha.40",
+		"version": "4.0.0-alpha.41",
 		"titleLang": {
 			"en": "jarvis - just another remarkable vis",
 			"uk": "jarvis - just another remarkable vis",
@@ -185,6 +185,30 @@
 				"read": true,
 				"write": false,
 				"def": ""
+			}
+		},
+		{
+			"_id": "info.proCheck",
+			"type": "state",
+			"common": {
+				"name": "Last Pro invoice check",
+				"role": "json",
+				"type": "string",
+				"read": true,
+				"write": false,
+				"def": ""
+			}
+		},
+		{
+			"_id": "info.mobileIntegrityRejected",
+			"type": "state",
+			"common": {
+				"name": "Mobile integrity check rejected",
+				"role": "indicator",
+				"type": "boolean",
+				"read": true,
+				"write": false,
+				"def": false
 			}
 		},
 		{
