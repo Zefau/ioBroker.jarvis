@@ -1,7 +1,5 @@
 name: Feature Request
 description: Funktionswunsch einreichen / Suggest an idea for this project
-labels: [":star2: feature"]
-assignees: [Zefau]
 type: Feature
 body:
   - type: textarea

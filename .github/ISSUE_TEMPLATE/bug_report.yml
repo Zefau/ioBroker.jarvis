@@ -1,7 +1,5 @@
 name: Bug Report
 description: Fehler melden / Create a report to help us improve
-labels: [":bug: bug"]
-assignees: [Zefau]
 type: Bug
 body:
   - type: markdown
