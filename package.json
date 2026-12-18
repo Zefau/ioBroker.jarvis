@@ -13,7 +13,7 @@
 		}
 	],
 	"dependencies": {
-		"@iobroker/adapter-core": "^3.4.3",
+		"@iobroker/adapter-core": "^3.5.0",
 		"axios": "^1.22.0",
 		"date-fns": "^4.4.0",
 		"fs-extra": "^11.4.1",
@@ -23,15 +23,15 @@
 		"rfdc": "^1.4.1",
 		"semver": "^7.8.6",
 		"uuid": "^14.0.3",
-		"ws": "^8.23.1"
+		"ws": "^8.23.3"
 	},
 	"description": "jarvis - just another remarkable vis",
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"@iobroker/testing": "^6.3.4",
+		"@iobroker/testing": "^6.3.6",
 		"@tsconfig/node24": "^24.0.6",
 		"@types/node": ">=24",
-		"eslint": "^10.16.0",
+		"eslint": "^10.17.0",
 		"globals": "^17.15.0"
 	},
 	"directories": {
@@ -76,7 +76,7 @@
 	"license": "CC-BY-NC-ND-4.0",
 	"main": "jarvis.min.js",
 	"name": "iobroker.jarvis",
-	"version": "4.0.0-alpha.41",
+	"version": "4.0.0-alpha.42",
 	"overrides": {
 		"mocha": {
 			"glob": "^14.0.7",

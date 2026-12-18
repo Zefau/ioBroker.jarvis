@@ -28,6 +28,16 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.42 (2026-12-18)
+
+#### HIGHLIGHTS of this Release (1 changes)
+- added `PWA Installieren geht nicht unter Android` (`App: Android :robot:`, [#2876](https://github.com/Zefau/ioBroker.jarvis/issues/2876))
+
+#### Features added (3 changes)
+- added `[v3.2.0-beta.44] Type vom DP wird falsch zurückgegeben` (`System: Core`, [#2701](https://github.com/Zefau/ioBroker.jarvis/issues/2701))
+- added `[v3.2.0-beta.44] SwitchAction schaltet obwohl DP read-only` (`System: Core`, `Component: SwitchAction`, [#2698](https://github.com/Zefau/ioBroker.jarvis/issues/2698))
+- added `Object state value as device state label` (`AdapterImport`, [#398](https://github.com/Zefau/ioBroker.jarvis/issues/398))
+
 ### v4.0.0-alpha.41 (2026-12-16)
 
 #### Features added (1 changes)
@@ -48,16 +58,6 @@ No changelog available for this release.
 
 ### v4.0.0-alpha.38 (2026-12-14)
 No changelog available for this release.
-
-### v4.0.0-alpha.37 (2026-12-13)
-
-#### HIGHLIGHTS of this Release (1 changes)
-- added `use jarvis configurator over IPv6` (`connection :zap:`, [#2388](https://github.com/Zefau/ioBroker.jarvis/issues/2388))
-
-#### Features added (3 changes)
-- added `Improve Configuration Screens` (`System: Configuration`, [#1171](https://github.com/Zefau/ioBroker.jarvis/issues/1171))
-- added `add button to (un)collapse object tree in StateExplorer` ([#601](https://github.com/Zefau/ioBroker.jarvis/issues/601))
-- added `add possibility to delete all devices of a certain manufacturer` ([#338](https://github.com/Zefau/ioBroker.jarvis/issues/338))
 
 ### v3.1.6 (2023-05-22)
 

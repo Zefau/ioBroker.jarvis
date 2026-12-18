@@ -1,11 +1,10 @@
 name: Test and Release
 
-# Run this job on all pushes and pull requests
-# as well as tags with a semantic version
+# Run this job on pull requests and on tags with a semantic version.
+# Tags are pushed from any branch (e.g. master for v4, a maintenance branch for v3.2),
+# so branch pushes themselves do not trigger a run.
 on:
   push:
-    branches:
-      - "master"
     tags:
       # normal versions
       - "v[0-9]+.[0-9]+.[0-9]+"
