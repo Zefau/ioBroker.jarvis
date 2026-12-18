@@ -28,6 +28,9 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-alpha.43 (2026-12-18)
+No changelog available for this release.
+
 ### v4.0.0-alpha.42 (2026-12-18)
 
 #### HIGHLIGHTS of this Release (1 changes)
@@ -55,9 +58,6 @@ No changelog available for this release.
 - added `Option in den Einstellungen -> eigenen Cache löschen` ([#2696](https://github.com/Zefau/ioBroker.jarvis/issues/2696))
 - added `Geräteeinstellungen im Auswahldialog den Wert des Datenpunktes anzeigen` ([#2272](https://github.com/Zefau/ioBroker.jarvis/issues/2272))
 - added `Standard DPs Möglichkeit JSON zu kopieren` ([#2241](https://github.com/Zefau/ioBroker.jarvis/issues/2241))
-
-### v4.0.0-alpha.38 (2026-12-14)
-No changelog available for this release.
 
 ### v3.1.6 (2023-05-22)
 
