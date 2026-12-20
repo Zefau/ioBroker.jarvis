@@ -28,6 +28,11 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-beta.1 (2026-12-20)
+
+#### HIGHLIGHTS of this Release (1 changes)
+- added `PWA Installieren geht nicht unter Android` (`App: Android :robot:`, [#2876](https://github.com/Zefau/ioBroker.jarvis/issues/2876))
+
 ### v4.0.0-beta.0 (2026-12-18)
 No changelog available for this release.
 
@@ -48,9 +53,6 @@ No changelog available for this release.
 
 #### Features added (1 changes)
 - added `Import von Homematic Devices` (`AdapterImport`, [#2730](https://github.com/Zefau/ioBroker.jarvis/issues/2730))
-
-### v4.0.0-alpha.40 (2026-12-14)
-No changelog available for this release.
 
 ### v3.1.6 (2023-05-22)
 
