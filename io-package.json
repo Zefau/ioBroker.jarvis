@@ -1,7 +1,7 @@
 {
 	"common": {
 		"name": "jarvis",
-		"version": "4.0.0-beta.1",
+		"version": "4.0.0-beta.2",
 		"titleLang": {
 			"en": "jarvis - just another remarkable vis",
 			"uk": "jarvis - just another remarkable vis",
@@ -285,9 +285,18 @@
 		},
 		{
 			"_id": "settings",
-			"type": "state",
+			"type": "folder",
 			"common": {
 				"name": "Settings",
+				"read": true,
+				"write": false
+			}
+		},
+		{
+			"_id": "settings.json",
+			"type": "state",
+			"common": {
+				"name": "Settings JSON",
 				"role": "json",
 				"type": "string",
 				"read": true,
