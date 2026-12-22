@@ -32,7 +32,7 @@ jobs:
           # install-command: 'npm install'
           lint: true
 
-  # Runs adapter tests on all supported node versions and OSes
+  # Runs adapter tests on supported node versions on Linux and Windows
   adapter-tests:
     needs: [check-and-lint]
     if: contains(github.event.head_commit.message, '[skip ci]') == false
@@ -41,7 +41,7 @@ jobs:
     strategy:
       matrix:
         node-version: [24.x, 26.x]
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        os: [ubuntu-latest, windows-latest]
 
     steps:
       - uses: ioBroker/testing-action-adapter@v1

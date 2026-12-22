@@ -28,6 +28,9 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.0-beta.4 (2026-12-22)
+No changelog available for this release.
+
 ### v4.0.0-beta.2 (2026-12-22)
 No changelog available for this release.
 
@@ -41,16 +44,6 @@ No changelog available for this release.
 
 ### v4.0.0-alpha.43 (2026-12-18)
 No changelog available for this release.
-
-### v4.0.0-alpha.42 (2026-12-18)
-
-#### HIGHLIGHTS of this Release (1 changes)
-- added `PWA Installieren geht nicht unter Android` (`App: Android :robot:`, [#2876](https://github.com/Zefau/ioBroker.jarvis/issues/2876))
-
-#### Features added (3 changes)
-- added `[v3.2.0-beta.44] Type vom DP wird falsch zurückgegeben` (`System: Core`, [#2701](https://github.com/Zefau/ioBroker.jarvis/issues/2701))
-- added `[v3.2.0-beta.44] SwitchAction schaltet obwohl DP read-only` (`System: Core`, `Component: SwitchAction`, [#2698](https://github.com/Zefau/ioBroker.jarvis/issues/2698))
-- added `Object state value as device state label` (`AdapterImport`, [#398](https://github.com/Zefau/ioBroker.jarvis/issues/398))
 
 ### v3.1.6 (2023-05-22)
 
