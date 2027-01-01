@@ -29,6 +29,9 @@ jarvis - just another remarkable vis
 ## Changelog
 
 ### v4.0.1 (2026-12-23)
+- fixed `Many states imported by automated importer` ([#3025](https://github.com/Zefau/ioBroker.jarvis/issues/3025))
+
+### v4.0.0 (2026-12-23)
 
 #### HIGHLIGHTS of this Release (15 changes)
 - added `Rethink and refactor Device Management` (`usability`, `System: Device Management`, [#2998](https://github.com/Zefau/ioBroker.jarvis/issues/2998))
