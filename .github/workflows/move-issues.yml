@@ -7,7 +7,6 @@ on:
       - "v[0-9]+.[0-9]+.[0-9]+"
       # pre-releases
       - "v[0-9]+.[0-9]+.[0-9]+-**"
-  pull_request: {}
 
 env:
   GH_TOKEN: ${{ secrets.TOKEN }}
@@ -25,6 +24,10 @@ jobs:
         id: version
         run: |
             V=$(jq .version package.json | sed 's/"//g')
+            if [[ "$GITHUB_REF_NAME" != "v$V" ]]; then
+                echo "Release tag $GITHUB_REF_NAME does not match package version v$V" >&2
+                exit 1
+            fi
             echo "VERSION=v$V" >> $GITHUB_OUTPUT # for subsequent jobs
             echo v$V
 
