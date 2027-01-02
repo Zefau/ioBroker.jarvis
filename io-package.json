@@ -30,7 +30,17 @@
 		},
 		"news": {
 			"4.0.3": {
-				"en": "#### Features added (1 changes)\n- added `Update documentation with screenshots` ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n"
+				"en": "#### Features added (1 changes)\n- added `Update documentation with screenshots` ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n",
+				"de": "#### Neue Funktionen (1 Änderung)\n- Dokumentation mit Screenshots aktualisiert ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n",
+				"ru": "#### Новые функции (1 изменение)\n- Документация обновлена и дополнена снимками экрана ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n",
+				"pt": "#### Novos recursos (1 alteração)\n- Documentação atualizada com capturas de tela ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n",
+				"nl": "#### Nieuwe functies (1 wijziging)\n- Documentatie bijgewerkt met screenshots ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n",
+				"fr": "#### Nouvelles fonctionnalités (1 modification)\n- Documentation mise à jour avec des captures d’écran ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n",
+				"it": "#### Nuove funzionalità (1 modifica)\n- Documentazione aggiornata con screenshot ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n",
+				"es": "#### Nuevas funciones (1 cambio)\n- Documentación actualizada con capturas de pantalla ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n",
+				"pl": "#### Nowe funkcje (1 zmiana)\n- Zaktualizowano dokumentację o zrzuty ekranu ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n",
+				"uk": "#### Нові функції (1 зміна)\n- Документацію оновлено та доповнено знімками екрана ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n",
+				"zh-cn": "#### 新增功能（1 项更改）\n- 更新文档并添加屏幕截图 ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))\n"
 			},
 			"4.0.2": {
 				"en": "#### Bugs solved (1 changes)\n- fixed `Update Dependencies` ([#3024](https://github.com/Zefau/ioBroker.jarvis/issues/3024))\n"

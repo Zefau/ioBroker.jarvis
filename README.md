@@ -28,6 +28,10 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### **WORK IN PROGRESS**
+
+- (@Apollon77) Revised all texts and the translations
+
 ### v4.0.3 (2027-01-02)
 
 #### Features added (1 changes)
