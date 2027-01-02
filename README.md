@@ -28,6 +28,11 @@ jarvis - just another remarkable vis
 
 ## Changelog
 
+### v4.0.3 (2027-01-02)
+
+#### Features added (1 changes)
+- added `Update documentation with screenshots` ([#3026](https://github.com/Zefau/ioBroker.jarvis/issues/3026))
+
 ### v4.0.2 (2027-01-01)
 
 #### Bugs solved (1 changes)
@@ -229,7 +234,7 @@ jarvis - just another remarkable vis
 The CC BY-NC-ND 4.0 License
 https://creativecommons.org/licenses/by-nc-nd/4.0/
 
-Copyright (c) 2020-2026 Zefau <zefau@mailbox.org>
+Copyright (c) 2020-2027 Zefau <zefau@mailbox.org>
 
 By exercising the Licensed Rights (defined below), You accept and agree to be bound by the terms and conditions of this Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public License ("Public License").
 
