@@ -1,13 +1,13 @@
 {
     "authentication": "Authenticatie",
-    "authenticationConfiguration": "Verificatie voor configuratie",
-    "authenticationOptionGroup": "Authenticatie via gebruikersaanmelding",
+    "authenticationConfiguration": "Authenticatie voor de jarvis-configuratie",
+    "authenticationOptionGroup": "Aanmelding met ioBroker-gebruiker",
     "authenticationOptionNone": "Geen authenticatie",
-    "authenticationOptionPassword": "Authenticatie met behulp van een wachtwoord",
+    "authenticationOptionPassword": "Wachtwoord",
     "certChained": "Ketencertificaat",
-    "certPrivate": "Privé certificaat",
+    "certPrivate": "Privécertificaat",
     "certPublic": "Openbaar certificaat",
-    "port": "Haven",
+    "port": "Poort",
     "secureConnection": "Beveiligde verbinding",
-    "useSecureConnection": "Gebruik beveiligde verbinding"
+    "useSecureConnection": "HTTPS gebruiken"
 }

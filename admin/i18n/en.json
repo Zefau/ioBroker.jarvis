@@ -1,13 +1,13 @@
 {
     "authentication": "Authentication",
-    "authenticationConfiguration": "Authentication for Configuration",
-    "authenticationOptionGroup": "Authentication using user login",
-    "authenticationOptionNone": "No Authentication",
-    "authenticationOptionPassword": "Authentication using a password",
-    "certChained": "Chain Certificate",
-    "certPrivate": "Private Certificate",
-    "certPublic": "Public Certificate",
+    "authenticationConfiguration": "Authentication for the jarvis configuration",
+    "authenticationOptionGroup": "Login with ioBroker user",
+    "authenticationOptionNone": "No authentication",
+    "authenticationOptionPassword": "Password",
+    "certChained": "Chained certificate",
+    "certPrivate": "Private certificate",
+    "certPublic": "Public certificate",
     "port": "Port",
-    "secureConnection": "Secure Connection",
-    "useSecureConnection": "Use Secure Connection"
+    "secureConnection": "Secure connection",
+    "useSecureConnection": "Use HTTPS"
 }

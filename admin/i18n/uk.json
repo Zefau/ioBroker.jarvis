@@ -1,13 +1,13 @@
 {
     "authentication": "Автентифікація",
-    "authenticationConfiguration": "Автентифікація для конфігурації",
-    "authenticationOptionGroup": "Вхід за допомогою облікового запису користувача",
+    "authenticationConfiguration": "Автентифікація для конфігурації jarvis",
+    "authenticationOptionGroup": "Вхід під користувачем ioBroker",
     "authenticationOptionNone": "Без автентифікації",
-    "authenticationOptionPassword": "Автентифікація за допомогою пароля",
+    "authenticationOptionPassword": "Пароль",
     "certChained": "Ланцюжок сертифікатів",
     "certPrivate": "Приватний сертифікат",
     "certPublic": "Публічний сертифікат",
     "port": "Порт",
-    "secureConnection": "Захищене з'єднання",
-    "useSecureConnection": "Використовувати захищене з'єднання"
+    "secureConnection": "Безпечне з’єднання",
+    "useSecureConnection": "Використовувати HTTPS"
 }

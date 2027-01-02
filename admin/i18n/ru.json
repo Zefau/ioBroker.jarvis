@@ -1,13 +1,13 @@
 {
     "authentication": "Аутентификация",
-    "authenticationConfiguration": "Аутентификация для конфигурации",
-    "authenticationOptionGroup": "Аутентификация с использованием логина пользователя",
-    "authenticationOptionNone": "Нет аутентификации",
-    "authenticationOptionPassword": "Аутентификация с помощью пароля",
-    "certChained": "Цепной сертификат",
-    "certPrivate": "Частный сертификат",
-    "certPublic": "Публичный сертификат",
+    "authenticationConfiguration": "Аутентификация для конфигурации jarvis",
+    "authenticationOptionGroup": "Вход под пользователем ioBroker",
+    "authenticationOptionNone": "Без аутентификации",
+    "authenticationOptionPassword": "Пароль",
+    "certChained": "Цепочка сертификатов",
+    "certPrivate": "Закрытый сертификат",
+    "certPublic": "Открытый сертификат",
     "port": "Порт",
-    "secureConnection": "Безопасное соединение",
-    "useSecureConnection": "Используйте безопасное соединение"
+    "secureConnection": "Защищённое соединение",
+    "useSecureConnection": "Использовать HTTPS"
 }

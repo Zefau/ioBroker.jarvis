@@ -1,13 +1,13 @@
 {
-    "authentication": "验证",
-    "authenticationConfiguration": "配置认证",
-    "authenticationOptionGroup": "使用用户登录进行身份验证",
-    "authenticationOptionNone": "无需验证",
-    "authenticationOptionPassword": "使用密码进行身份验证",
-    "certChained": "连锁证书",
-    "certPrivate": "私人证书",
+    "authentication": "身份验证",
+    "authenticationConfiguration": "jarvis 配置的身份验证",
+    "authenticationOptionGroup": "使用 ioBroker 用户登录",
+    "authenticationOptionNone": "无身份验证",
+    "authenticationOptionPassword": "密码",
+    "certChained": "证书链",
+    "certPrivate": "私有证书",
     "certPublic": "公共证书",
-    "port": "港口",
+    "port": "端口",
     "secureConnection": "安全连接",
-    "useSecureConnection": "使用安全连接"
+    "useSecureConnection": "使用 HTTPS"
 }

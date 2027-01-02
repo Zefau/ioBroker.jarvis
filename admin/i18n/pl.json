@@ -1,13 +1,13 @@
 {
     "authentication": "Uwierzytelnianie",
-    "authenticationConfiguration": "Uwierzytelnianie dla konfiguracji",
-    "authenticationOptionGroup": "Uwierzytelnianie za pomocą loginu użytkownika",
-    "authenticationOptionNone": "Brak autoryzacji",
-    "authenticationOptionPassword": "Uwierzytelnianie za pomocą hasła",
-    "certChained": "Certyfikat łańcuszka",
+    "authenticationConfiguration": "Uwierzytelnianie konfiguracji jarvis",
+    "authenticationOptionGroup": "Logowanie użytkownikiem ioBroker",
+    "authenticationOptionNone": "Brak uwierzytelniania",
+    "authenticationOptionPassword": "Hasło",
+    "certChained": "Certyfikat łańcuchowy",
     "certPrivate": "Certyfikat prywatny",
     "certPublic": "Certyfikat publiczny",
     "port": "Port",
     "secureConnection": "Bezpieczne połączenie",
-    "useSecureConnection": "Użyj bezpiecznego połączenia"
+    "useSecureConnection": "Użyj HTTPS"
 }

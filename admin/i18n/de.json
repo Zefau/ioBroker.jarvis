@@ -1,13 +1,13 @@
 {
     "authentication": "Authentifizierung",
-    "authenticationConfiguration": "Authentifizierung für die Konfiguration",
-    "authenticationOptionGroup": "Authentifizierung mittels Benutzeranmeldung",
+    "authenticationConfiguration": "Authentifizierung für die jarvis-Konfiguration",
+    "authenticationOptionGroup": "Anmeldung mit ioBroker-Benutzer",
     "authenticationOptionNone": "Keine Authentifizierung",
-    "authenticationOptionPassword": "Authentifizierung mittels Passwort",
-    "certChained": "Kettenzertifikat",
+    "authenticationOptionPassword": "Passwort",
+    "certChained": "Verkettetes Zertifikat",
     "certPrivate": "Privates Zertifikat",
     "certPublic": "Öffentliches Zertifikat",
     "port": "Port",
-    "secureConnection": "Sichere Verbindung",
-    "useSecureConnection": "Verwenden Sie eine sichere Verbindung"
+    "secureConnection": "Verschlüsselte Verbindung",
+    "useSecureConnection": "HTTPS verwenden"
 }
